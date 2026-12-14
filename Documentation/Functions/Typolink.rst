@@ -817,8 +817,9 @@ file.identifier
     The identifier of a file: the uid of its storage and its path in the
     storage, `<storage>:<path>`, or only a path. For a path, TYPO3 uses the
     storage that contains it, for example the storage of :path:`fileadmin/`
-    for `fileadmin/path/myfile.jpg`. If the path is in no storage, TYPO3
-    renders the link text without a link.
+    for `fileadmin/path/myfile.jpg`. If the file does not exist or its path
+    is in no storage, TYPO3 renders only the link text, or nothing if there
+    is no link text.
 
     ..  versionchanged:: 15.0
         :changelog: breaking-110361-1785715200
