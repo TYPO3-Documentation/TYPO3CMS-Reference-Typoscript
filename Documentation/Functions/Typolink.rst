@@ -810,11 +810,21 @@ file.identifier
 
 ..  confval:: file.identifier
     :name: typolink-handler-file-identifier
-    :type: :ref:`integer <data-type-integer>`
+    :type: :ref:`string <data-type-string>`
+    :changed: 15.0 breaking-110361-1785715200
     :Example: `t3://file?identifier=fileadmin/path/myfile.jpg`
 
-    The identifier of a file using combined `<storage>:<path>` reference or a direct
-    reference to a file in the default storage with UID `0` as a fallback.
+    The identifier of a file: the uid of its storage and its path in the
+    storage, `<storage>:<path>`, or only a path. For a path, TYPO3 uses the
+    storage that contains it, for example the storage of :path:`fileadmin/`
+    for `fileadmin/path/myfile.jpg`. If the path is in no storage, TYPO3
+    renders the link text without a link.
+
+    ..  versionchanged:: 15.0
+        :changelog: breaking-110361-1785715200
+
+        A path that is in no storage is no longer resolved in a default
+        storage with the uid `0`.
 
     Examples:
 
