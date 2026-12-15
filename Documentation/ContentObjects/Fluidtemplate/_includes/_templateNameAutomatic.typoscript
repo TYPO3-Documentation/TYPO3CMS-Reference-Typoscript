@@ -26,6 +26,7 @@ lib.stdContent {
     20 = EXT:my_sitepackage/Resources/Private/Templates
   }
   variables {
-    foo = bar
+    foo = TEXT
+    foo.value = bar
   }
 }
