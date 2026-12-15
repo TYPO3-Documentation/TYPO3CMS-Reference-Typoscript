@@ -484,11 +484,18 @@ Properties for parsing data
         Processing instructions to be applied to content.
 
         ..  Note::
-            If you enter a string value, this will be interpreted as a
-            reference to a global object path in the TypoScript object tree.
+            If the value starts with `<`, it is a reference to a global object
+            path in the TypoScript object tree. Examples are
+            :typoscript:`parseFunc =< lib.parseFunc_RTE` and
+            :typoscript:`parseFunc = < lib.parseFunc_RTE`.
             This will be the basic configuration for parseFunc merged with any
             properties you add here. It works like references does for
             content elements.
+
+            A value without `<`, for example
+            :typoscript:`parseFunc = lib.parseFunc_RTE`, is no reference.
+            TYPO3 ignores it. If parseFunc has no properties of its own, TYPO3
+            then throws a :php-short:`\LogicException`.
 
         ..  rubric:: Examples
 
