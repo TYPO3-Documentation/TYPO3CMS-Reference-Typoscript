@@ -29,6 +29,7 @@ can be set like this:
     :depth: 1
 
 ..  _setup-config-xmlprologue:
+..  _confval-config-typolinklinkaccessrestrictedpages-xmlprologue:
 ..  _setup-config-typolinklinkaccessrestrictedpages-atagparams:
 ..  _setup-config-typolinklinkaccessrestrictedpages-addparams:
 ..  _setup-config-sendcacheheaders:
@@ -74,16 +75,41 @@ can be set like this:
 Properties of 'config'
 ======================
 
-..  versionchanged:: 14.0
-    :changelog: breaking-108114-1763085569
-
-    `config.absRefPrefix` was removed.
-
 ..  confval-menu::
     :name: config-properties
     :caption: Properties of the CONFIG object
     :display: table
     :type:
+
+    ..  rubric:: absRefPrefix
+
+    ..  confval:: absRefPrefix
+        :name: config-absrefprefix
+        :type: :ref:`string <data-type-string>`
+        :default: `auto`
+        :Example: `Prefix the URLs of files and resources <https://docs.typo3.org/permalink/t3tsref:setup-config-absrefprefix>`_
+
+        TYPO3 adds this string in front of the relative URLs of files and
+        resources that it generates in the frontend. Examples are the public
+        URLs of files in a local storage, the :html:`src` attribute of images and
+        the URLs of extension resources.
+
+        :typoscript:`config.absRefPrefix = auto` adds the web path of the
+        TYPO3 installation, for example `/`. If TYPO3 runs in a sub-folder,
+        the path includes the sub-folder. TYPO3 uses `auto` when the property
+        is not set.
+
+        If `config.forceAbsoluteUrls <https://docs.typo3.org/permalink/t3tsref:confval-config-forceabsoluteurls>`_
+        is enabled, TYPO3 adds the site URL instead. Then
+        :typoscript:`absRefPrefix` has no effect.
+
+        ..  versionchanged:: 14.0
+            :changelog: breaking-108114-1763085569
+
+            TYPO3 no longer searches the finished page content for links to
+            resources to add the prefix to them. Code that builds a link to a
+            resource itself must create the final URL, for example with the
+            URI and asset related Fluid ViewHelpers.
 
     ..  rubric:: additionalHeaders
 
@@ -333,8 +359,8 @@ Properties of 'config'
         :type: :ref:`string <data-type-string>`
 
         If set, then a document type declaration (and an XML prologue) will be
-        generated. The value can either be a complete doctype or one of the
-        following keywords:
+        generated. The value must be one of the following keywords. Any other
+        value gives the HTML5 doctype.
 
         `xhtml_trans`
             for the XHTML 1.0 Transitional doctype.
@@ -1089,31 +1115,36 @@ Properties of 'config'
 
         See :ref:`Define custom styling for access restricted page links <setup-config-typolinklinkaccessrestrictedpages>` above.
 
-    ..  rubric:: typolinkLinkAccessRestrictedPages_xmlprologue
+    ..  rubric:: xmlprologue
 
-    ..  confval:: typolinkLinkAccessRestrictedPages_xmlprologue
-        :name: config-typolinkLinkAccessRestrictedPages-xmlprologue
+    ..  confval:: xmlprologue
+        :name: config-xmlprologue
         :type: :ref:`string <data-type-string>`
 
-        If empty (not set) then the default XML 1.0 prologue is set, when the
-        doctype is set to a known keyword (e.g. :typoscript:`xhtml_11`):
+        If empty (not set), TYPO3 sets the XML prologue that belongs to the
+        `doctype <https://docs.typo3.org/permalink/t3tsref:confval-config-doctype>`_:
+
+        *   XML 1.1 for `xhtml_11` and `xhtml+rdfa_10`
+        *   XML 1.0 for the other XHTML doctypes
+        *   No prologue for `html5` and `none`
+
+        For example, the XML 1.0 prologue is:
 
         ..  code-block:: none
             :caption: Output
 
-            <?xml version="1.0" encoding="utf-8">
+            <?xml version="1.0" encoding="utf-8"?>
 
-        If set to one of the following keywords then a standard prologue will
-        be set:
+        The value can also be one of these keywords:
 
-        `xml_10:`
-            XML 1.0 prologue (see above)
-        `xml_11:`
-            XML 1.1 prologue
-        `none:`
-            The default XML prologue is *not* set.
+        `xml_10`, `xml_11`
+            The same as an empty value. These keywords do not choose the XML
+            version.
+        `none`
+            The XML prologue is *not* set.
 
-        Any other string is used as the XML prologue itself.
+        Any other string is used as the XML prologue itself. To get a fixed
+        XML version, set the complete prologue as a string.
 
 ..  _setup-config-examples:
 
@@ -1122,6 +1153,36 @@ Examples of configuration in TypoScript using `config.`
 
 ..  contents::
     :local:
+
+..  _setup-config-absrefprefix-examples:
+..  _setup-config-absrefprefix:
+
+Prefix the URLs of files and resources
+--------------------------------------
+
+Demonstrates:
+    *   :confval:`config.absRefPrefix <config-absrefprefix>`
+
+Start the URLs of files and resources with a "/":
+
+..  code-block:: typoscript
+    :caption: EXT:my_sitepackage/Configuration/Sets/Main/setup.typoscript
+
+    config.absRefPrefix = /
+
+Start the URLs of files and resources with the path of a sub-folder:
+
+..  code-block:: typoscript
+    :caption: EXT:my_sitepackage/Configuration/Sets/Main/setup.typoscript
+
+    config.absRefPrefix = /some-subsite/
+
+Start the URLs of files and resources with a domain:
+
+..  code-block:: typoscript
+    :caption: EXT:my_sitepackage/Configuration/Sets/Main/setup.typoscript
+
+    config.absRefPrefix = https://example.org/
 
 ..  _setup-config-cache:
 

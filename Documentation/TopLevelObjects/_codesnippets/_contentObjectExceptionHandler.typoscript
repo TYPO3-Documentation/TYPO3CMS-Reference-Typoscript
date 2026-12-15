@@ -8,15 +8,15 @@ config.contentObjectExceptionHandler = TYPO3\CMS\Frontend\ContentObject\Exceptio
 config.contentObjectExceptionHandler.errorMessage = Oops an error occurred. Code: %s
 
 # Configure exception codes which will not be handled, but bubble up again (useful for temporary fatal errors)
-tt_content.login.20.exceptionHandler.ignoreCodes.10 = 1414512813
+tt_content.felogin_login.20.exceptionHandler.ignoreCodes.10 = 1414512813
 
 # Disable the exception handling for an individual plugin/ content object
-tt_content.login.20.exceptionHandler = 0
+tt_content.felogin_login.20.exceptionHandler = 0
 
 # ignoreCodes and errorMessage can be both configured globally …
 config.contentObjectExceptionHandler.errorMessage = Oops an error occurred. Code: %s
 config.contentObjectExceptionHandler.ignoreCodes.10 = 1414512813
 
 # … or locally for individual content objects
-tt_content.login.20.exceptionHandler.errorMessage = Oops an error occurred. Code: %s
-tt_content.login.20.exceptionHandler.ignoreCodes.10 = 1414512813
+tt_content.felogin_login.20.exceptionHandler.errorMessage = Oops an error occurred. Code: %s
+tt_content.felogin_login.20.exceptionHandler.ignoreCodes.10 = 1414512813

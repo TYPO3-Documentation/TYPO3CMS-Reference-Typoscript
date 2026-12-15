@@ -110,16 +110,19 @@ TypoScriptFrontendController, TSFE
 
 See also: `TypoScriptFrontendController, TSFE <https://docs.typo3.org/permalink/t3tsref:typoscript-frontend-controller@v13>`_
 
-..  _confval-config-absrefprefix:
-..  _setup-config-absrefprefix-examples:
-..  _setup-config-absrefprefix:
+..  _not-found-v14-absrefprefix-content-replacement:
 ..  _setup-config-additionalheaders:
 
-`config.absRefPrefix` removed from frontend TypoScript
-======================================================
+Prefixing of resource links in the page content removed
+-------------------------------------------------------
 
 ..  versionchanged:: 14.0
     :changelog: breaking-108114-1763085569
+
+TYPO3 no longer searches the finished page content for links to resources to
+add the prefix of `config.absRefPrefix <https://docs.typo3.org/permalink/t3tsref:confval-config-absrefprefix>`_
+to them. The property itself still exists. TYPO3 adds the prefix when it
+generates the URL of a file or a resource.
 
 Instances should check the rendered frontend for broken links after upgrading
 to TYPO3 v14 and substitute hard coded link generation with proper API calls,
