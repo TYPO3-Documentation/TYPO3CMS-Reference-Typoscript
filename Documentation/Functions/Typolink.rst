@@ -814,18 +814,19 @@ file.identifier
     :changed: 15.0 breaking-110361-1785715200
     :Example: `t3://file?identifier=fileadmin/path/myfile.jpg`
 
-    The identifier of a file: the uid of its storage and its path in the
-    storage, `<storage>:<path>`, or only a path. For a path, TYPO3 uses the
-    storage that contains it, for example the storage of :path:`fileadmin/`
-    for `fileadmin/path/myfile.jpg`. If the file does not exist or its path
-    is in no storage, TYPO3 renders only the link text, or nothing if there
-    is no link text.
+    The identifier of a file, consisting of the uid of the storage that contains
+    the file and the path of the file in that storage, `<storage>:<path>`, or
+    just a path (as in the example above). If it is just a path,
+    TYPO3 uses the storage that contains the path, for example, the
+    :path:`fileadmin/` storage in path `fileadmin/path/myfile.jpg`. If the file
+    does not exist or its path is not in any storage, TYPO3 renders the link text only,
+    or nothing if there is no link text.
 
     ..  versionchanged:: 15.0
         :changelog: breaking-110361-1785715200
 
-        A path that is in no storage is no longer resolved in a default
-        storage with the uid `0`.
+        A path that is not in any storage is no longer resolved to default uid `0`
+        storage. TYPO3 does not create a link for it.
 
     Examples:
 
