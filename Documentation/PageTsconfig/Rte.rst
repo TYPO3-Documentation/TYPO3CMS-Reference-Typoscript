@@ -114,9 +114,9 @@ disabled
     :name: rte-disabled
     :type: boolean
 
-    If set, the editor is disabled. This option is evaluated in :php:`\TYPO3\CMS\Backend\Form\FormEngine`
-    where it determines whether the RTE is rendered or not. Note that a backend user can also ultimately
-    disable RTE's in his user settings.
+    If set, the editor is disabled. This option is evaluated in
+    :php-short:`\TYPO3\CMS\RteCKEditor\Form\Resolver\RichTextNodeResolver`
+    where it determines whether the RTE is rendered or not.
 
 ..  index::
     RTE; Configuration
