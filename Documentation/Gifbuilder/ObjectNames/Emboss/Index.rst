@@ -32,7 +32,7 @@ blur
 
 ..  confval:: blur
     :name: gifbuilder-emboss-blur
-    :type: integer (1-99) / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`integer <data-type-integer>` (1-99) / :ref:`stdWrap <stdwrap>`
 
     Blurring of the shadow. Above 40 only values of 40, 50, 60, 70, 80, 90
     are relevant.
@@ -57,7 +57,7 @@ intensity
 
 ..  confval:: intensity
     :name: gifbuilder-emboss-intensity
-    :type: integer (0-100) / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`integer <data-type-integer>` (0-100) / :ref:`stdWrap <stdwrap>`
 
     How "massive" the emboss is. This value can - if it has a high value
     combined with a blurred shadow - create a kind of soft-edged outline.
@@ -82,7 +82,7 @@ opacity
 
 ..  confval:: opacity
     :name: gifbuilder-emboss-opacity
-    :type: integer (1-100) / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`integer <data-type-integer>` (1-100) / :ref:`stdWrap <stdwrap>`
 
     The degree to which the shadow conceals the background. Mathematically
     speaking: Opacity = Transparency^-1. For example, 100% opacity = 0%

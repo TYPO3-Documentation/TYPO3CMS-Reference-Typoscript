@@ -40,7 +40,7 @@ BackendLayouts.[backendLayout]
 
     ..  confval:: title
         :name: mod-web-layout-BackendLayouts-backendLayout-title
-        :type: string or language identifier
+        :type: :ref:`string <data-type-string>` or language identifier
 
         The title of a backend layout. It will be displayed in the page
         properties in the backend.
@@ -52,7 +52,7 @@ BackendLayouts.[backendLayout]
 
     ..  confval:: icon
         :name: mod-web-layout-BackendLayouts-backendLayout-icon
-        :type: string, extension path to an image file
+        :type: :ref:`string <data-type-string>`, extension path to an image file
 
         The icon in the page properties.
 
@@ -71,7 +71,7 @@ BackendLayouts.[backendLayout]
 
         ..  confval:: colCount
             :name: mod-web-layout-BackendLayouts-backendLayout-title-config-backend_layout.colCount
-            :type: integer
+            :type: :ref:`integer <data-type-integer>`
 
             The total number of columns in the backend layout.
 
@@ -79,7 +79,7 @@ BackendLayouts.[backendLayout]
 
         ..  confval:: rowCount
             :name: mod-web-layout-BackendLayouts-backendLayout-title-config-backend_layout.rowCount
-            :type: integer
+            :type: :ref:`integer <data-type-integer>`
 
             The total number of rows in the backend layout.
 
@@ -91,7 +91,7 @@ BackendLayouts.[backendLayout]
 
             ..  confval:: name
                 :name: mod-web-layout-BackendLayouts-backendLayout-title-config-backend_layout-rows-row-columns-col-name
-                :type: string or language identifier
+                :type: :ref:`string <data-type-string>` or language identifier
 
                 The name of the input area where content elements can be added. Will be
                 displayed in the :guilabel:`Page` module.
@@ -100,7 +100,7 @@ BackendLayouts.[backendLayout]
 
             ..  confval:: colPos
                 :name: mod-web-layout-BackendLayouts-backendLayout-title-config-backend_layout-rows-row-columns-col-colPos
-                :type: integer, 0 - maxInt
+                :type: :ref:`integer <data-type-integer>`, 0 - maxInt
 
                 If content elements have been  added to this area, the value of `colPos`
 
@@ -108,7 +108,7 @@ BackendLayouts.[backendLayout]
 
             ..  confval:: identifier
                 :name: mod-web-layout-BackendLayouts-backendLayout-title-config-backend_layout-rows-row-columns-col-identifier
-                :type: string
+                :type: :ref:`string <data-type-string>`
                 :required: true
 
                 ..  versionchanged:: 15.0
@@ -135,7 +135,7 @@ BackendLayouts.[backendLayout]
 
             ..  confval:: slideMode
                 :name: mod-web-layout-BackendLayouts-backendLayout-title-config-backend_layout-rows-row-columns-col-slideMode
-                :type: string, "" (empty string), "slide", "collect", "collectReverse"
+                :type: :ref:`string <data-type-string>`, "" (empty string), "slide", "collect", "collectReverse"
 
                 Whether the content elements of this area are also taken
                 from the parent pages.
@@ -153,7 +153,7 @@ BackendLayouts.[backendLayout]
 
             ..  confval:: colspan
                 :name: mod-web-layout-BackendLayouts-backendLayout-title-config-backend_layout-rows-row-columns-col-colspan
-                :type: integer, 1 - :confval:`mod-web-layout-BackendLayouts-backendLayout-title-config-backend_layout.colCount`
+                :type: :ref:`integer <data-type-integer>`, 1 - :confval:`mod-web-layout-BackendLayouts-backendLayout-title-config-backend_layout.colCount`
 
                 Can be used if the content element area should span multiple
                 columns as in the "Jumbotron" example above.
@@ -162,7 +162,7 @@ BackendLayouts.[backendLayout]
 
             ..  confval:: rowspan
                 :name: mod-web-layout-BackendLayouts-backendLayout-title-config-backend_layout-rows-row-columns-col-rowspan
-                :type: integer, 1 - :confval:`mod-web-layout-BackendLayouts-backendLayout-title-config-backend_layout.rowCount`
+                :type: :ref:`integer <data-type-integer>`, 1 - :confval:`mod-web-layout-BackendLayouts-backendLayout-title-config-backend_layout.rowCount`
 
                 Can be used if the content element area spans multiple
                 rows.

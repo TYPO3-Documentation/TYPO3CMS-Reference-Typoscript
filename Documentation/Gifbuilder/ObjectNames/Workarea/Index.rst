@@ -27,7 +27,7 @@ clear
 
 ..  confval:: clear
     :name: gifbuilder-workarea-clear
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     Sets the current work area to the default work area.
 

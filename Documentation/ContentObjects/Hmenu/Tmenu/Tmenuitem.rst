@@ -222,7 +222,7 @@ altTarget
 
 ..  confval:: altTarget
     :name: tmenuitem-altTarget
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     Alternative target overriding the target property of the
     ref:`TMENU <tmenu>`, if set.

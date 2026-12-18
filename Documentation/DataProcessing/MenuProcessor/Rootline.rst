@@ -46,7 +46,7 @@ special.range
 
 ..  confval:: special.range
     :name: hmenu-rootline-special-range
-    :type: string /:ref:`stdWrap <stdwrap>`
+    :type: :ref:`string <data-type-string>` / :ref:`stdWrap <stdwrap>`
     :Syntax: `[begin-level] | [end-level]`
     :Example: :ref:`Example: Skip the current page <hmenu-special-rootline-range-example>`
 
@@ -60,7 +60,7 @@ special.reverseOrder
 
 ..  confval:: special.reverseOrder
     :name: hmenu-rootline-special-reverseOrder
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: `false`
 
     If set to true, the order of the root line menu elements will be
@@ -73,7 +73,7 @@ special.targets.[level number]
 
 ..  confval:: special.targets.[level number]
     :name: hmenu-rootline-special-targets
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: `false`
     :Example: :ref:`Example: Set targets for levels <hmenu-special-rootline-targets-example>`
 

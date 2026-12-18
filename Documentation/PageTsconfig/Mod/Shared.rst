@@ -72,7 +72,7 @@ defaultLanguageFlag
 
 ..  confval:: defaultLanguageFlag
     :name: mod-share-defaultLanguageFlag
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     Country flag shown for the "Default" language in the backend, used in
     :guilabel:`Content > Records` and :guilabel:`Content > Layout` module.
@@ -112,7 +112,7 @@ defaultLanguageLabel
 
 ..  confval:: defaultLanguageLabel
     :name: mod-share-defaultLanguageLabel
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     Alternate label for "Default" when language labels are shown in the interface.
 
@@ -136,7 +136,7 @@ disableLanguages
 
 ..  confval:: disableLanguages
     :name: mod-share-disableLanguages
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     Comma-separated list of language UIDs which will be disabled in the given page tree.
 
@@ -151,7 +151,7 @@ disableSysNoteButton
 
 ..  confval:: disableSysNoteButton
     :name: mod-share-disableSysNoteButton
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     Disables the `sys_note` creation button in the modules' top button bar
     in the :guilabel:`Page`, :guilabel:`List` and :guilabel:`Info`

@@ -57,7 +57,7 @@ ext
 
 ..  confval:: ext
     :name: imgresource-ext
-    :type: string / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`string <data-type-string>` / :ref:`stdWrap <stdwrap>`
     :default: web
 
     Target file extension for the processed image. The value :typoscript:`web` checks if
@@ -77,7 +77,7 @@ width
 
 ..  confval:: width
     :name: imgresource-width
-    :type: integer / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`integer <data-type-integer>` / :ref:`stdWrap <stdwrap>`
 
     If both the width and the height are set and one of the numbers is
     appended by an :typoscript:`m`, the proportions will be preserved and thus
@@ -124,7 +124,7 @@ height
 
 ..  confval:: height
     :name: imgresource-height
-    :type: integer / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`integer <data-type-integer>` / :ref:`stdWrap <stdwrap>`
 
     See :ref:`width <imgresource-width>`.
 
@@ -312,7 +312,7 @@ maxW
 
 ..  confval:: maxW
     :name: imgresource-maxW
-    :type: integer / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`integer <data-type-integer>` / :ref:`stdWrap <stdwrap>`
 
     Maximum width
 
@@ -324,7 +324,7 @@ maxH
 
 ..  confval:: maxH
     :name: imgresource-maxH
-    :type: integer / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`integer <data-type-integer>` / :ref:`stdWrap <stdwrap>`
 
     Maximum height
 
@@ -336,7 +336,7 @@ minW
 
 ..  confval:: minW
     :name: imgresource-minW
-    :type: integer / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`integer <data-type-integer>` / :ref:`stdWrap <stdwrap>`
 
     Minimum width (overrules maxW/maxH)
 
@@ -348,7 +348,7 @@ minH
 
 ..  confval:: minH
     :name: imgresource-minH
-    :type: integer / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`integer <data-type-integer>` / :ref:`stdWrap <stdwrap>`
 
     Minimum height (overrules maxW/maxH)
 

@@ -359,7 +359,7 @@ templateRootPath
 
 ..  confval:: templateRootPath
     :name: fluidtemplate-templaterootpath
-    :type: file path /:ref:`stdWrap <stdwrap>`
+    :type: file path / :ref:`stdWrap <stdwrap>`
 
     Sets a specific template path, usually
     :file:`EXT:my_extension/Resources/Private/Templates/` or a folder below that

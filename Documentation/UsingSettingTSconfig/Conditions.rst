@@ -42,7 +42,7 @@ applicationContext
 
 ..  confval:: applicationContext
     :name: tsconfig-condition-applicationContext
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     The current application context as a string. See :ref:`Application context <t3coreapi:bootstrapping-context>`.
 
@@ -120,7 +120,7 @@ tree.level
 
 ..  confval:: tree.level
     :name: tsconfig-condition-tree-level
-    :type: integer
+    :type: :ref:`integer <data-type-integer>`
 
     The current tree level. Only available in page TSconfig, not
     in user TSconfig. Starts at `1` (root level).
@@ -153,7 +153,7 @@ tree.pagelayout
 
 ..  confval:: tree.pagelayout
     :name: tsconfig-condition-tree-pagelayout
-    :type: integer / string
+    :type: :ref:`integer <data-type-integer>` / string
 
     Check for the page backend layout including the inheritance in
     the field :guilabel:`Backend Layout (subpages of this page)`. Only available in page TSconfig,
@@ -278,7 +278,7 @@ backend.user.isAdmin
 
 ..  confval:: backend.user.isAdmin
     :name: tsconfig-condition-backend-user-isAdmin
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     True if current user is admin.
 
@@ -299,7 +299,7 @@ backend.user.isLoggedIn
 
 ..  confval:: backend.user.isLoggedIn
     :name: tsconfig-condition-backend-user-isLoggedIn
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     True if current user is logged in.
 
@@ -326,7 +326,7 @@ backend.user.userId
 
 ..  confval:: backend.user.userId
     :name: tsconfig-condition-backend-user-userId
-    :type: integer
+    :type: :ref:`integer <data-type-integer>`
 
     UID of current user.
 
@@ -371,7 +371,7 @@ backend.user.userGroupList
 
 ..  confval:: backend.user.userGroupList
     :name: tsconfig-condition-backend-user-userGroupList
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     Comma-separated list of group UIDs.
 
@@ -410,7 +410,7 @@ workspace.workspaceId
 
 ..  confval:: .workspaceId
     :name: tsconfig-condition-workspace-workspaceId
-    :type: integer
+    :type: :ref:`integer <data-type-integer>`
 
     UID of current workspace.
 
@@ -435,7 +435,7 @@ workspace.isLive
 
 ..  confval:: workspace.isLive
     :name: tsconfig-condition-workspace-isLive
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     True if current workspace is live.
 
@@ -460,7 +460,7 @@ workspace.isOffline
 
 ..  confval:: workspace.isOffline
     :name: tsconfig-condition-workspace-isOffline
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     True if current workspace is offline
 
@@ -497,7 +497,7 @@ typo3.version
 
 ..  confval:: typo3.version
     :name: tsconfig-condition-typo3-version
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     TYPO3 version (e.g. 14.3.0-dev)
 
@@ -522,7 +522,7 @@ typo3.branch
 
 ..  confval:: typo3.branch
     :name: tsconfig-condition-typo3-branch
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     TYPO3 branch (e.g. 14.3)
 
@@ -548,7 +548,7 @@ typo3.devIpMask
 
 ..  confval:: typo3.devIpMask
     :name: tsconfig-condition-typo3-devIpMask
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     :php:`$GLOBALS['TYPO3_CONF_VARS']['SYS']['devIPmask']`
 
@@ -581,7 +581,7 @@ date()
 
 ..  confval:: date([parameter])
     :name: tsconfig-condition-function-date
-    :type: integer
+    :type: :ref:`integer <data-type-integer>`
     :Parameter: [parameter]: string / integer
 
     Get current date in given format. See PHP `date <https://www.php.net/manual/en/function.date.php>`_
@@ -604,7 +604,7 @@ like()
 
 ..  confval:: like([search-string], [pattern])
     :name: tsconfig-condition-function-like
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :Parameter: [search-string] : string; [pattern]: string
 
     This function has two parameters. The first parameter is the string to search in,
@@ -655,7 +655,7 @@ compatVersion()
 
 ..  confval:: compatVersion([version-pattern])
     :name: tsconfig-condition-function-compatVersion
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :Parameter: [version-pattern]: string
 
     Compares against the current TYPO3 branch.
@@ -675,7 +675,7 @@ getenv()
 
 ..  confval:: getenv([enviroment_variable])
     :name: tsconfig-condition-function-getenv
-    :type: string
+    :type: :ref:`string <data-type-string>`
     :Parameter: [enviroment_variable]: string
 
     PHP function `getenv <https://www.php.net/manual/en/function.getenv.php>`_.
@@ -722,7 +722,7 @@ site()
 
 ..  confval:: site([keyword])
     :name: tsconfig-condition-function-site
-    :type: string
+    :type: :ref:`string <data-type-string>`
     :Parameter: [keyword]: string
 
     Get value from site configuration, or null if no site was found or property
