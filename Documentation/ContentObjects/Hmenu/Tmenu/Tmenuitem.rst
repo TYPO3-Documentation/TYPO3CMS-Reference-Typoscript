@@ -36,7 +36,7 @@ allWrap
 
 ..  confval:: allWrap
     :name: tmenuitem-allWrap
-    :type: :ref:`Wrap <data-type-wrap>` / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`wrap <data-type-wrap>` / :ref:`stdWrap <stdwrap>`
 
     Wraps the whole item.
 
@@ -47,7 +47,7 @@ wrapItemAndSub
 
 ..  confval:: wrapItemAndSub
     :name: tmenuitem-wrapItemAndSub
-    :type: :ref:`Wrap <data-type-wrap>` / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`wrap <data-type-wrap>` / :ref:`stdWrap <stdwrap>`
 
     Wraps the whole item and any submenu concatenated to it.
 
@@ -84,7 +84,7 @@ beforeWrap
 
 ..  confval:: beforeWrap
     :name: tmenuitem-beforeWrap
-    :type: :ref:`Wrap <data-type-wrap>`
+    :type: :ref:`wrap <data-type-wrap>`
 
     Wrap around the :ref:`.before <tmenuitem-before>` code.
 
@@ -104,7 +104,7 @@ afterWrap
 
 ..  confval:: afterWrap
     :name: tmenuitem-afterWrap
-    :type: :ref:`Wrap <data-type-wrap>`
+    :type: :ref:`wrap <data-type-wrap>`
 
     Wrap around the :ref:`.after <tmenuitem-after>` code.
 
@@ -115,7 +115,7 @@ linkWrap
 
 ..  confval:: linkWrap
     :name: tmenuitem-linkWrap
-    :type: :ref:`Wrap <data-type-wrap>`
+    :type: :ref:`wrap <data-type-wrap>`
 
 ..  _tmenuitem-stdwrap:
 
@@ -209,7 +209,7 @@ stdWrap2
 
 ..  confval:: stdWrap2
     :name: tmenuitem-stdWrap2
-    :type: :ref:`Wrap <data-type-wrap>` / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`wrap <data-type-wrap>` / :ref:`stdWrap <stdwrap>`
     :default: \|
 
     stdWrap to the total link text and :html:`<a>` tag. (Notice that the plain

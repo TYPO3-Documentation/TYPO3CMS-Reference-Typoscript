@@ -68,7 +68,7 @@ http.wrap
 
 ..  confval:: http.wrap
     :name: makelinks-http-wrap
-    :type: :ref:`Wrap <data-type-wrap>` / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`wrap <data-type-wrap>` / :ref:`stdWrap <stdwrap>`
 
     Wrap around the link.
 
@@ -143,7 +143,7 @@ mailto.wrap
 
 ..  confval:: mailto.wrap
     :name: makelinks-mailto.wrap
-    :type: :ref:`Wrap <data-type-wrap>` / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`wrap <data-type-wrap>` / :ref:`stdWrap <stdwrap>`
 
     Wrap around the link.
 

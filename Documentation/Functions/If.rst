@@ -66,7 +66,7 @@ contains
 
 ..  confval::  contains
     :name: if-contains
-    :type:  value / :ref:`stdWrap <stdwrap>`
+    :type: value / :ref:`stdWrap <stdwrap>`
 
     Returns true, if the content contains :typoscript:`value`.
 
@@ -98,7 +98,7 @@ endsWith
 
 ..  confval::  endsWith
     :name: if-endsWith
-    :type:  value / :ref:`stdWrap <stdwrap>`
+    :type: value / :ref:`stdWrap <stdwrap>`
 
     Returns true, if the content ends with :typoscript:`value`.
 
@@ -262,7 +262,7 @@ startsWith
 
 ..  confval::  startsWith
     :name: if-startsWith
-    :type:  value / :ref:`stdWrap <stdwrap>`
+    :type: value / :ref:`stdWrap <stdwrap>`
 
     Returns true, if the content starts with :typoscript:`value`.
 

@@ -8,7 +8,7 @@ GIFBUILDER
 
 ..  confval:: GIFBUILDER
     :name: gifbuilder
-    :type: :ref:`imgResource <imgresource>`
+    :type: :ref:`imgResource <data-type-imgresource>`
 
     Creates an image file from a numbered list of GIFBUILDER objects, such
     as texts and images.

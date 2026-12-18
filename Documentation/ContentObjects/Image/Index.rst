@@ -61,7 +61,7 @@ if
 
 ..  confval:: if
     :name: image-if
-    :type: :ref:`->if <if>`
+    :type: :ref:`if <if>`
 
     If "if" returns false, the image is not shown!
 
@@ -72,7 +72,7 @@ file
 
 ..  confval:: file
     :name: image-file
-    :type: :ref:`->imgResource <imgresource>`
+    :type: :ref:`imgResource <data-type-imgresource>`
 
 ..  _cobj-image-params:
 
@@ -496,7 +496,7 @@ linkWrap
 
 ..  confval:: linkWrap
     :name: image-linkWrap
-    :type: :ref:`Wrap <data-type-wrap>` / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`wrap <data-type-wrap>` / :ref:`stdWrap <stdwrap>`
 
     (before ".wrap")
 
@@ -531,7 +531,7 @@ stdWrap
 
 ..  confval:: stdWrap
     :name: image-stdWrap
-    :type: :ref:`->stdWrap <stdwrap>`
+    :type: :ref:`stdWrap <stdwrap>`
 
 
 ..  _cobj-image-examples:

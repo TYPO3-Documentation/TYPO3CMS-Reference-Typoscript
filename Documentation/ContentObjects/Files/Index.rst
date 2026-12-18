@@ -235,7 +235,7 @@ stdWrap
 
 ..  confval:: stdWrap
     :name: files-stdWrap
-    :type: :ref:`->stdWrap <stdwrap>`
+    :type: :ref:`stdWrap <stdwrap>`
 
 
 ..  index:: FILES; references
