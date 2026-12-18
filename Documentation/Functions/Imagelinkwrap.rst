@@ -164,7 +164,7 @@ wrap
 
 ..  confval:: imageLinkWrap.wrap
     :name: imagelinkwrap-wrap
-    :type: :ref:`Wrap <data-type-wrap>`
+    :type: :ref:`wrap <data-type-wrap>`
 
     This wrap is placed around the `<img>`-tag in the preview window.
     Needs :typoscript:`JSwindow = 1`.

@@ -113,7 +113,7 @@ Properties
 
     ..  confval:: copyLevels
         :name: user-setup-copyLevels
-        :type: positive integer
+        :type: :ref:`positive integer <data-type-positive-integer>`
 
         Recursive Copy: Enter the number of page sub-levels to include, when a page is copied
 
@@ -139,7 +139,7 @@ Properties
 
     ..  confval:: emailMeAtLogin
         :name: user-setup-emailMeAtLogin
-        :type:  boolean
+        :type: :ref:`boolean <data-type-boolean>`
 
         Notify me by email, when somebody logs into my account
 
@@ -192,7 +192,7 @@ Properties
 
     ..  confval:: titleLen
         :name: user-setup-titleLen
-        :type: positive integer
+        :type: :ref:`positive integer <data-type-positive-integer>`
 
         Maximum length of rendered record titles in the backend interface.
         It is used in several places: page tree, edit masks, workspace module, etc.

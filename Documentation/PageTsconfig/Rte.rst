@@ -484,7 +484,7 @@ entryHTMLparser_db
 
 ..  confval:: proc.entryHTMLparser_db
     :name: rte-proc-entryHTMLparser_db
-    :type: :ref:`boolean <data-type-boolean>` / :ref:`HTMLparser <t3tsref:htmlparser>`
+    :type: :ref:`boolean <data-type-boolean>` / :ref:`HTMLparser <htmlparser>`
 
     Applies to all kinds of processing.
 
@@ -500,7 +500,7 @@ entryHTMLparser_rte
 
 ..  confval:: proc.entryHTMLparser_rte
     :name: rte-proc-entryHTMLparser_rte
-    :type: :ref:`boolean <data-type-boolean>` / :ref:`HTMLparser <t3tsref:htmlparser>`
+    :type: :ref:`boolean <data-type-boolean>` / :ref:`HTMLparser <htmlparser>`
 
     Applies to all kinds of processing.
 
@@ -516,7 +516,7 @@ exitHTMLparser_db
 
 ..  confval:: proc.exitHTMLparser_db
     :name: rte-proc-exitHTMLparser_db
-    :type: :ref:`boolean <data-type-boolean>` / :ref:`HTMLparser <t3tsref:htmlparser>`
+    :type: :ref:`boolean <data-type-boolean>` / :ref:`HTMLparser <htmlparser>`
 
     Applies to all kinds of processing.
 
@@ -532,7 +532,7 @@ exitHTMLparser_rte
 
 ..  confval:: proc.exitHTMLparser_rte
     :name: rte-proc-exitHTMLparser_rte
-    :type: :ref:`boolean <data-type-boolean>` / :ref:`HTMLparser <t3tsref:htmlparser>`
+    :type: :ref:`boolean <data-type-boolean>` / :ref:`HTMLparser <htmlparser>`
 
     Applies to all kinds of processing.
 
@@ -549,7 +549,7 @@ HTMLparser_db
 
 ..  confval:: proc.HTMLparser_db
     :name: rte-proc-HTMLparser_db
-    :type: :ref:`HTMLparser <t3tsref:htmlparser>`
+    :type: :ref:`HTMLparser <htmlparser>`
 
     Applies for `ts_transform` and `css_transform` only.
 
@@ -606,7 +606,7 @@ HTMLparser_rte
 
 ..  confval:: proc.HTMLparser_rte
     :name: rte-proc-HTMLparser_rte
-    :type: :ref:`HTMLparser <t3tsref:htmlparser>`
+    :type: :ref:`HTMLparser <htmlparser>`
 
     Applies for `ts_transform` and `css_transform` only.
 

@@ -161,7 +161,7 @@ maxHeight
 
 ..  confval:: maxHeight
     :name: gifbuilder-properties-maxHeight
-    :type: positive integer / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`positive integer <data-type-positive-integer>` / :ref:`stdWrap <stdwrap>`
 
     Maximal height of the image file.
 
@@ -173,7 +173,7 @@ maxWidth
 
 ..  confval:: maxWidth
     :name: gifbuilder-properties-maxWidth
-    :type: positive integer / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`positive integer <data-type-positive-integer>` / :ref:`stdWrap <stdwrap>`
 
     Maximal width of the image file.
 

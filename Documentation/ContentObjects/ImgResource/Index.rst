@@ -50,7 +50,7 @@ file
 
 ..  confval:: file
     :name: img-resource-file
-    :type: :ref:`->imgResource <imgresource>`
+    :type: :ref:`imgResource <data-type-imgresource>`
 
 ..  _cobj-img-resource-stdwrap:
 
@@ -59,4 +59,4 @@ stdWrap
 
 ..  confval:: stdWrap
     :name: img-resource-stdWrap
-    :type: :ref:`->stdWrap <stdwrap>`
+    :type: :ref:`stdWrap <stdwrap>`

@@ -112,7 +112,7 @@ opacity
 
 ..  confval:: opacity
     :name: gifbuilder-box-opacity
-    :type: positive integer (1-100) / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`positive integer <data-type-positive-integer>` (1-100) / :ref:`stdWrap <stdwrap>`
     :default: 100
 
     The degree to which the box conceals the background.
