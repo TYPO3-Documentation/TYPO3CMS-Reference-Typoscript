@@ -63,7 +63,7 @@ clickTitleMode
 
 ..  confval:: clickTitleMode
     :name: mod-web-list-clickTitleMode
-    :type: string
+    :type: :ref:`string <data-type-string>`
     :default: edit
 
     Keyword which defines what happens when a user clicks a record title in the list.
@@ -89,7 +89,7 @@ csvDelimiter
 
 ..  confval:: csvDelimiter
     :name: mod-web-list-csvDelimiter
-    :type: string
+    :type: :ref:`string <data-type-string>`
     :default: `,`
 
     Defines the default delimiter for CSV downloads (Microsoft Excel expects
@@ -120,7 +120,7 @@ csvQuote
 
 ..  confval:: csvQuote
     :name: mod-web-list-csvQuote
-    :type: string
+    :type: :ref:`string <data-type-string>`
     :default: `"`
 
     Defines the default quoting character for CSV downloads. The value set will
@@ -176,7 +176,7 @@ disableSingleTableView
 
 ..  confval:: disableSingleTableView
     :name: mod-web-list-disableSingleTableView
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     If set, then the links on the table titles which shows a single table
     listing will not be available - including sorting links on columns
@@ -191,7 +191,7 @@ displayColumnSelector
 
 ..  confval:: displayColumnSelector
     :name: mod-web-list-displayColumnSelector
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: `true`
 
     The column selector is enabled by default and can be disabled with this
@@ -206,7 +206,7 @@ displayRecordDownload
 
 ..  confval:: displayRecordDownload
     :name: mod-web-list-displayRecordDownload
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: `1`
 
     The "Download" functionality is available in the :guilabel:`Content > Records`
@@ -528,7 +528,7 @@ newPageWizard.override
 
 ..  confval:: newPageWizard.override
     :name: mod-web-list-newPageWizard-override
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     If set to an extension key, then the specified module or route will be used for creating
     new elements on the page.
@@ -743,7 +743,7 @@ searchLevel.default
 
 ..  confval:: searchLevel.default
     :name: mod-web-list-searchLevel-default
-    :type: integer
+    :type: :ref:`integer <data-type-integer>`
 
     This option allows to define one of the available level options
     as the default level to use.

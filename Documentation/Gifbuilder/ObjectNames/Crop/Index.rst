@@ -90,7 +90,7 @@ crop
 
 ..  confval:: crop
     :name: gifbuilder-crop-crop
-    :type: x,y,w,h :ref:`+calc <gifbuilder-calc>` /:ref:`stdWrap <stdwrap>`
+    :type: x,y,w,h :ref:`+calc <gifbuilder-calc>` / :ref:`stdWrap <stdwrap>`
 
     x,y is the offset of the crop frame from the position specified by
     :ref:`align <gifbuilder-crop-align>`.

@@ -39,7 +39,7 @@ extTarget
 
 ..  confval:: extTarget
     :name: typolink-extTarget
-    :type: string / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`string <data-type-string>` / :ref:`stdWrap <stdwrap>`
     :default: "" (no target set)
 
     Target used for external links
@@ -52,7 +52,7 @@ fileTarget
 
 ..  confval:: fileTarget
     :name: typolink-fileTarget
-    :type: string / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`string <data-type-string>` / :ref:`stdWrap <stdwrap>`
 
     Target used for file links
 
@@ -83,7 +83,7 @@ target
 
 ..  confval:: target
     :name: typolink-target
-    :type: string / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`string <data-type-string>` / :ref:`stdWrap <stdwrap>`
 
     Target used for internal links
 
@@ -702,7 +702,7 @@ page
 
 ..  confval:: page
     :name: typolink-handler-page
-    :type: string of parameters
+    :type: :ref:`string <data-type-string>` of parameters
     :Implementation: :t3src:`core/Classes/LinkHandling/PageLinkHandler.php`
     :Example:  `t3://page?uid=42&type=3`
 
@@ -758,7 +758,7 @@ page.parameters
 
 ..  confval:: page.parameters
     :name: typolink-handler-page-parameters
-    :type: string of parameters
+    :type: :ref:`string <data-type-string>` of parameters
     :Example: `t3://page?uid=1313&my=param&will=get&added=here`
 
     String of parameters, prefixed with `&`, to be added to the URL.
@@ -784,7 +784,7 @@ file
 
 ..  confval:: file
     :name: typolink-handler-file
-    :type: string of parameters
+    :type: :ref:`string <data-type-string>` of parameters
     :Implementation: :t3src:`core/Classes/LinkHandling/FileLinkHandler.php`
     :Example:  `t3://file?uid=13`
 
@@ -835,7 +835,7 @@ folder
 
 ..  confval:: folder
     :name: typolink-handler-folder
-    :type: string of parameters
+    :type: :ref:`string <data-type-string>` of parameters
     :Implementation: :t3src:`core/Classes/LinkHandling/FolderLinkHandler.php`
     :Example:  `t3://folder?storage=1&identifier=myfolder`
 
@@ -874,7 +874,7 @@ email
 
 ..  confval:: email
     :name: typolink-handler-email
-    :type: string of parameters
+    :type: :ref:`string <data-type-string>` of parameters
     :Implementation: :t3src:`core/Classes/LinkHandling/EmailLinkHandler.php`
     :Example:  `t3://email?email=mailto:user@example.org`
 
@@ -888,7 +888,7 @@ url
 
 ..  confval:: url
     :name: typolink-handler-url
-    :type: string of parameters
+    :type: :ref:`string <data-type-string>` of parameters
     :Implementation: :t3src:`core/Classes/LinkHandling/EmailLinkHandler.php`
     :Example:  `t3://url?url=example.org`
 
@@ -913,7 +913,7 @@ record
 
 ..  confval:: record
     :name: typolink-handler-record
-    :type: string of parameters
+    :type: :ref:`string <data-type-string>` of parameters
     :Implementation: :t3src:`core/Classes/LinkHandling/RecordLinkHandler.php`
     :Example: `t3://record?identifier=my_content&uid=123`
 
@@ -960,7 +960,7 @@ phone
 
 ..  confval:: phone
     :name: typolink-handler-phone
-    :type: string of parameters
+    :type: :ref:`string <data-type-string>` of parameters
     :Implementation: :t3src:`core/Classes/LinkHandling/TelephoneLinkHandler.php`
     :Example:  `t3://phone?phone=tel:+4912345678`
 

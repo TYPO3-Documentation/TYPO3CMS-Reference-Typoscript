@@ -55,7 +55,7 @@ http.extTarget
 
 ..  confval:: http.extTarget
     :name: makelinks-http-extTarget
-    :type: string
+    :type: :ref:`string <data-type-string>`
     :default: \_top
 
     The target of the link.
@@ -112,7 +112,7 @@ http.ATagParams
 
 ..  confval:: http.ATagParams
     :name: makelinks-http-ATagParams
-    :type: string / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`string <data-type-string>` / :ref:`stdWrap <stdwrap>`
 
     Additional parameters
 
@@ -168,7 +168,7 @@ mailto.ATagParams
 
 ..  confval:: mailto.ATagParams
     :name: makelinks-mailto.ATagParams
-    :type: string / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`string <data-type-string>` / :ref:`stdWrap <stdwrap>`
 
     Additional parameters
 

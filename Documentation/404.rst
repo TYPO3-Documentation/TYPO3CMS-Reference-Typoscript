@@ -67,7 +67,7 @@ Page TSconfig v15 changes
 
 ..  confval:: disableSearchBox
     :name: mod-web-list-disableSearchBox
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :removed: 15.0 breaking-105641-1791964585
 
     Use `enableSearchBox <https://docs.typo3.org/permalink/t3tsref:pagetsconfigweblist-enablesearchbox>`_

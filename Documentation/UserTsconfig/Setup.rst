@@ -79,7 +79,7 @@ Properties
 
     ..  confval:: setup.fields.[fieldName].disabled
         :name: user-setup-fields-fieldName-disabled
-        :type: boolean
+        :type: :ref:`boolean <data-type-boolean>`
 
         On top of being able to set default values or override them, it is also possible to
         hide fields in the :guilabel:`User Settings` module, using `setup.fields.[fieldName].disabled = 1`.
@@ -96,7 +96,7 @@ Properties
 
     ..  confval:: backendTitleFormat
         :name: user-setup-backendTitleFormat
-        :type: string
+        :type: :ref:`string <data-type-string>`
 
         Format of window title in backend. Possible values:
 
@@ -125,7 +125,7 @@ Properties
 
     ..  confval:: edit_docModuleUpload
         :name: user-setup-edit-docModuleUpload
-        :type: boolean
+        :type: :ref:`boolean <data-type-boolean>`
 
         Allow file upload directly from file reference fields within backend forms.
 
@@ -160,7 +160,7 @@ Properties
 
     ..  confval:: neverHideAtCopy
         :name: user-setup-neverHideAtCopy
-        :type: boolean
+        :type: :ref:`boolean <data-type-boolean>`
 
         If set, then the hideAtCopy feature for records in TCE will not be used.
 
@@ -170,7 +170,7 @@ Properties
 
     ..  confval:: showHiddenFilesAndFolders
         :name: user-setup-showHiddenFilesAndFolders
-        :type: boolean
+        :type: :ref:`boolean <data-type-boolean>`
 
         If set, hidden files and folders will be shown in the
         :guilabel:`Media`.
@@ -181,7 +181,7 @@ Properties
 
     ..  confval:: startModule
         :name: user-setup-startModule
-        :type: string
+        :type: :ref:`string <data-type-string>`
 
         Name of the module that is called when the user logs into the backend, for
         example `web_layout`, `web_list`, `web_view`, `web_info`, `web_ts` etc.

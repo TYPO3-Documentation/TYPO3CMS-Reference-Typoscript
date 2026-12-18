@@ -57,7 +57,7 @@ blur
 
 ..  confval:: blur
     :name: gifbuilder-effect-blur
-    :type: integer (1-99)
+    :type: :ref:`integer <data-type-integer>` (1-99)
     :default: 0
 
     Blurs the edges inside the image.
@@ -78,7 +78,7 @@ charcoal
 
 ..  confval:: charcoal
     :name: gifbuilder-effect-charcoal
-    :type: integer (1-5)
+    :type: :ref:`integer <data-type-integer>` (1-5)
     :default: 0
 
     Makes the image look as if it has been drawn with charcoal and defines
@@ -100,7 +100,7 @@ colors
 
 ..  confval:: colors
     :name: gifbuilder-effect-colors
-    :type: integer (2-255)
+    :type: :ref:`integer <data-type-integer>` (2-255)
 
     Defines the number of different colors to use in the image.
 
@@ -260,7 +260,7 @@ rotate
 
 ..  confval:: rotate
     :name: gifbuilder-effect-rotate
-    :type: integer (0-360)
+    :type: :ref:`integer <data-type-integer>` (0-360)
     :default: 0
 
     Number of degrees for a clockwise rotation.
@@ -284,7 +284,7 @@ sharpen
 
 ..  confval:: sharpen
     :name: gifbuilder-effect-sharpen
-    :type: integer (0-99)
+    :type: :ref:`integer <data-type-integer>` (0-99)
     :default: 0
 
     Sharpens the edges inside the image.
@@ -305,7 +305,7 @@ shear
 
 ..  confval:: shear
     :name: gifbuilder-effect-shear
-    :type: integer (-85 - 85)
+    :type: :ref:`integer <data-type-integer>` (-85 - 85)
     :default: 0
 
     Number of degrees for a horizontal shearing. Horizontal shearing
@@ -329,7 +329,7 @@ solarize
 
 ..  confval:: solarize
     :name: gifbuilder-effect-solarize
-    :type: integer (0-99)
+    :type: :ref:`integer <data-type-integer>` (0-99)
     :default: 0
 
     Color reduction, "burning" the brightest colors black. The brighter the
@@ -354,7 +354,7 @@ swirl
 
 ..  confval:: swirl
     :name: gifbuilder-effect-swirl
-    :type: integer (-720 - 720)
+    :type: :ref:`integer <data-type-integer>` (-720 - 720)
     :default: 0
 
     The image is swirled or spun from its center.

@@ -115,7 +115,7 @@ Properties of 'config'
 
     ..  confval:: admPanel
         :name: config-admPanel
-        :type: boolean
+        :type: :ref:`boolean <data-type-boolean>`
 
         :typoscript:`config.admPanel = 1` enables the admin panel. See
         :ref:`Configuration in the Admin Panel manual <ext_adminpanel:typoscript-config-admpanel>`.
@@ -428,7 +428,7 @@ Properties of 'config'
 
     ..  confval:: headerComment
         :name: config-headerComment
-        :type: string / `stdWrap <https://docs.typo3.org/permalink/t3tsref:stdwrap>`_
+        :type: :ref:`string <data-type-string>` / `stdWrap <https://docs.typo3.org/permalink/t3tsref:stdwrap>`_
         :changed: 15.0 feature-109862-1792231200
 
         ..  versionchanged:: 15.0
@@ -474,7 +474,7 @@ Properties of 'config'
 
     ..  confval:: htmlTag.attributes.[attribute]
         :name: config-htmlTag-attributes
-        :type: string / `stdWrap <https://docs.typo3.org/permalink/t3tsref:stdwrap>`_
+        :type: :ref:`string <data-type-string>` / `stdWrap <https://docs.typo3.org/permalink/t3tsref:stdwrap>`_
         :Example: setup-config-htmltag-attributes
 
         ..  versionchanged:: 14.0
@@ -743,7 +743,7 @@ Properties of 'config'
 
     ..  confval:: namespaces.[identifier]
         :name: config-namespaces
-        :type: string
+        :type: :ref:`string <data-type-string>`
         :Example:setup-config-namespaces
 
         This property enables you to add XML namespaces (`xmlns`) to the :html:`<html>`

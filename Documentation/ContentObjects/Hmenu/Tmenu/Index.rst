@@ -261,7 +261,7 @@ Properties
 
     ..  confval:: target
         :name: menu-common-properties-target
-        :type: string
+        :type: :ref:`string <data-type-string>`
         :default: self
 
         Target of the menu links
@@ -296,7 +296,7 @@ Properties
 
     ..  confval:: IProcFunc
         :name: menu-common-properties-IProcFunc
-        :type: function name
+        :type: :ref:`function name <data-type-function-name>`
 
         The internal array "I" is passed to this function and expected
         returned as well. Subsequent to this function call the menu item is
@@ -423,7 +423,7 @@ Properties
 
     ..  confval:: itemArrayProcFunc
         :name: menu-common-properties-itemArrayProcFunc
-        :type: function name
+        :type: :ref:`function name <data-type-function-name>`
 
         The first variable passed to this function is the "menuArr" array with
         the menu items as they are collected based on the type of menu.

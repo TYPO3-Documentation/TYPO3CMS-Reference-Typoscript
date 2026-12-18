@@ -62,7 +62,7 @@ defaultUploadFolder
 
 ..  confval:: defaultUploadFolder
     :name: options-defaultUploadFolder
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     Identical to the user TSconfig setting
     :ref:`options.defaultUploadFolder <useroptions-defaultuploadfolder>`,

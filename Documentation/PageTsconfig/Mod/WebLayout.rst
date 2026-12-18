@@ -31,7 +31,7 @@ allowInconsistentLanguageHandling
 
 ..  confval:: allowInconsistentLanguageHandling
     :name: mod-web-layout-allowInconsistentLanguageHandling
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     By default, TYPO3 will not allow you to mix translated content and
     independent content in the :guilabel:`Content > Layout` module.
@@ -100,7 +100,7 @@ defaultLanguageLabel
 
 ..  confval:: defaultLanguageLabel
     :name: mod-web-layout-defaultLanguageLabel
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     Alternate label for "Default" when language labels are shown in the interface.
 
@@ -117,7 +117,7 @@ defLangBinding
 
 ..  confval:: defLangBinding
     :name: mod-web-layout-defLangBinding
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: 1
 
     ..  versionchanged:: 14.0
@@ -144,7 +144,7 @@ hideRestrictedCols
 
 ..  confval:: hideRestrictedCols
     :name: mod-web-layout-hideRestrictedCols
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: false
 
     If activated, only columns will be shown in the backend that the editor is
@@ -177,7 +177,7 @@ localization.enableCopy
 
 ..  confval:: localization.enableCopy
     :name: mod-web-layout-localization-enableCopy
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: 1
 
     Enables the creation of copies of content elements into languages in the translation wizard ("free mode").
@@ -207,7 +207,7 @@ localization.enableTranslate
 
 ..  confval:: localization.enableTranslate
     :name: mod-web-layout-localization-enableTranslate
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: 1
 
     Enables simple translations of content elements in the translation wizard ("connected mode").
@@ -277,7 +277,7 @@ noCreateRecordsLink
 
 ..  confval:: noCreateRecordsLink
     :name: mod-web-layout-noCreateRecordsLink
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: 0
 
     If set, the link in the bottom of the page, "Create new record", is hidden.
@@ -292,7 +292,7 @@ tt_content.preview
 
 ..  confval:: tt_content.preview
     :name: mod-web-layout-tt-content-preview
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     It is possible to render previews of your own content elements in the
     :guilabel:`Content > Layout` module.
