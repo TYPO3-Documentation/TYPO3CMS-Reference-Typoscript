@@ -359,8 +359,8 @@ Properties of 'config'
         :type: :ref:`string <data-type-string>`
 
         If set, then a document type declaration (and an XML prologue) will be
-        generated. The value must be one of the following keywords. Any other
-        value gives the HTML5 doctype.
+        generated. Set one of the following keywords. For any other value,
+        TYPO3 renders the HTML5 doctype.
 
         `xhtml_trans`
             for the XHTML 1.0 Transitional doctype.
