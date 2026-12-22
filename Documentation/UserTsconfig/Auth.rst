@@ -42,7 +42,7 @@ auth.mfa.required
 
 ..  confval:: auth.mfa.required
     :name: user-auth-mfa-required
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     Require multi-factor authentication for a user. This overrules the global configuration
     and can therefore also be used to unset the requirement by using `0` as value.
@@ -59,7 +59,7 @@ auth.mfa.disableProviders
 
 ..  confval:: auth.mfa.disableProviders
     :name: auth.mfa.disableProviders
-    :type: string, comma separated list of strings
+    :type: :ref:`string <data-type-string>`, comma separated list of strings
     :Example: :ref:`Example: Disable a multi-factor authentication provider <user-auth-mfa-disableproviders-example>`
 
     Disable multi-factor authentication providers for the current user or group.
@@ -74,7 +74,7 @@ auth.mfa.recommendedProvider
 
 ..  confval:: auth.mfa.recommendedProvider
     :name: auth.mfa.recommendedProvider
-    :type: string
+    :type: :ref:`string <data-type-string>`
     :Example: :ref:`Example: Set a recommended multi-factor authentication provider <user-auth-mfa-recommendedprovider-example>`
 
     Set a recommended multi-factor authentication provider on a per user or user group basis, which overrules

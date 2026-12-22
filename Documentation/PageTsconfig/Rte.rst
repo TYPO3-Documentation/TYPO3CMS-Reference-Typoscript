@@ -112,7 +112,7 @@ disabled
 
 ..  confval:: disabled
     :name: rte-disabled
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     If set, the editor is disabled. This option is evaluated in :php:`\TYPO3\CMS\Backend\Form\FormEngine`
     where it determines whether the RTE is rendered or not. Note that a backend user can also ultimately
@@ -149,7 +149,7 @@ buttons.link.targetSelector.disabled
 
 ..  confval:: buttons.link.targetSelector.disabled
     :name: rte-buttons-link-targetselector-disabled
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: 0
 
     If set, the selection of link target is removed from the link
@@ -162,7 +162,7 @@ buttons.link.pageIdSelector.enabled
 
 ..  confval:: buttons.link.pageIdSelector.enabled
     :name: rte-buttons-link-pageidselector-enabled
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: 0
 
     If set, the specification of a page id, without using the page tree,
@@ -178,7 +178,7 @@ buttons.link.queryParametersSelector.enabled
 
 ..  confval:: buttons.link.queryParametersSelector.enabled
     :name: rte-buttons-link-queryparametersselector-enabled
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: 0
 
     If set, an additional field is enabbled in the link insertion/update
@@ -192,7 +192,7 @@ buttons.link.relAttribute.enabled
 
 ..  confval:: buttons.link.relAttribute.enabled
     :name: rte-buttons-link-relattribute-enabled
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: 0
 
     If set, an additional field is enabled in the link insertion/update
@@ -217,7 +217,7 @@ buttons.link.properties.class.required
 
 ..  confval:: buttons.link.properties.class.required
     :name: rte-buttons-link-properties-class-required
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     If set, a class must be selected for any link. Therefore, the empty
     option is removed from the class selector.
@@ -229,7 +229,7 @@ buttons.link.[ *type* ].properties.class.required
 
 ..  confval:: buttons.link.[type].properties.class.required
     :name: rte-buttons-link-type-properties-class-required
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     If set, a class must be selected for any link of the given type.
     Therefore, the empty option is removed from the class selector.
@@ -242,7 +242,7 @@ buttons.link.properties.target.default
 
 ..  confval:: buttons.link.properties.target.default
     :name: rte-buttons-link-properties-target-default
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     This sets the default target for new links in the RTE.
 
@@ -254,7 +254,7 @@ buttons.link.[ *type* ].properties.target.default
 
 ..  confval:: buttons.link.[type].properties.target.default
     :name: rte-buttons-link-type-properties-target-default
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     Specifies a default target for links of the given type.
     Possible types are: page, file, url, mail, spec. More types may be
@@ -335,7 +335,7 @@ allowAttributes
 
 ..  confval:: proc.allowAttributes
     :name: rte-proc-allowAttributes
-    :type: string with comma separated values, or array
+    :type: :ref:`string <data-type-string>` with comma separated values, or array
     :default: `class, id, title, dir, lang, xml:lang, itemscope, itemtype, itemprop`
 
     Applies for `css_transform` only.
@@ -384,7 +384,7 @@ allowedClasses
 
 ..  confval:: proc.allowedClasses
     :name: rte-proc-allowedClasses
-    :type: string with comma separated values
+    :type: :ref:`string <data-type-string>` with comma separated values
 
     Applies for `ts_transform` and `css_transform` only.
 
@@ -409,7 +409,7 @@ allowTags
 
 ..  confval:: proc.allowTags
     :name: rte-proc-allowTags
-    :type: string with comma separated values
+    :type: :ref:`string <data-type-string>` with comma separated values
 
     Applies for `ts_transform` and `css_transform` only.
 
@@ -427,7 +427,7 @@ allowTagsOutside
 
 ..  confval:: proc.allowTagsOutside
     :name: rte-proc-allowTagsOutside
-    :type: string with comma separated values
+    :type: :ref:`string <data-type-string>` with comma separated values
     :default: `address, article, aside, blockquote, footer, header, hr, nav, section, div`
 
     Applies for `ts_transform` and `css_transform` only.
@@ -455,7 +455,7 @@ blockElementList
 
 ..  confval:: proc.blockElementList
     :name: rte-proc-blockElementList
-    :type: string with comma separated values
+    :type: :ref:`string <data-type-string>` with comma separated values
 
     Comma-separated list of uppercase tags (e.g. `P,HR`) that overrides the list of HTML
     elements that will be treated as block elements by the RTE transformations.
@@ -469,7 +469,7 @@ denyTags
 
 ..  confval:: proc.denyTags
     :name: rte-proc-denyTags
-    :type: string with comma separated values
+    :type: :ref:`string <data-type-string>` with comma separated values
 
     Applies for `ts_transform` and `css_transform` only.
 
@@ -484,7 +484,7 @@ entryHTMLparser_db
 
 ..  confval:: proc.entryHTMLparser_db
     :name: rte-proc-entryHTMLparser_db
-    :type: boolean / :ref:`HTMLparser <t3tsref:htmlparser>`
+    :type: :ref:`boolean <data-type-boolean>` / :ref:`HTMLparser <t3tsref:htmlparser>`
 
     Applies to all kinds of processing.
 
@@ -500,7 +500,7 @@ entryHTMLparser_rte
 
 ..  confval:: proc.entryHTMLparser_rte
     :name: rte-proc-entryHTMLparser_rte
-    :type: boolean / :ref:`HTMLparser <t3tsref:htmlparser>`
+    :type: :ref:`boolean <data-type-boolean>` / :ref:`HTMLparser <t3tsref:htmlparser>`
 
     Applies to all kinds of processing.
 
@@ -516,7 +516,7 @@ exitHTMLparser_db
 
 ..  confval:: proc.exitHTMLparser_db
     :name: rte-proc-exitHTMLparser_db
-    :type: boolean / :ref:`HTMLparser <t3tsref:htmlparser>`
+    :type: :ref:`boolean <data-type-boolean>` / :ref:`HTMLparser <t3tsref:htmlparser>`
 
     Applies to all kinds of processing.
 
@@ -532,7 +532,7 @@ exitHTMLparser_rte
 
 ..  confval:: proc.exitHTMLparser_rte
     :name: rte-proc-exitHTMLparser_rte
-    :type: boolean / :ref:`HTMLparser <t3tsref:htmlparser>`
+    :type: :ref:`boolean <data-type-boolean>` / :ref:`HTMLparser <t3tsref:htmlparser>`
 
     Applies to all kinds of processing.
 

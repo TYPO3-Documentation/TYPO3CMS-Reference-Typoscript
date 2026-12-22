@@ -223,7 +223,7 @@ Properties
 
     ..  confval:: bodyTagCObject
         :name: page-bodyTagCObject
-        :type: cObject
+        :type: :ref:`cObject <data-type-cobject>`
 
         This is the default body tag. It is overridden by :ref:`bodyTag <confval-page-bodytag>`,
         if that is set.

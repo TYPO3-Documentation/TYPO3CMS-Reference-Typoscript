@@ -191,7 +191,7 @@ PAGE_TSCONFIG_ID
 
 ..  confval:: PAGE_TSCONFIG_ID
     :name: tceform-PAGE_TSCONFIG_ID
-    :type: integer
+    :type: :ref:`integer <data-type-integer>`
 
     This option allows to provide a value for dynamic SQL-WHERE parameters. The
     value is defined for a specific field of a table. For usage with flexform
@@ -263,7 +263,7 @@ PAGE_TSCONFIG_STR
 
 ..  confval:: PAGE_TSCONFIG_STR
     :name: tceform-PAGE_TSCONFIG_STR
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     See above.
 
@@ -298,7 +298,7 @@ colorPalette
 
 ..  confval:: colorPalette
     :name: tceform-colorPalette
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
      Assign a :ref:`color palette <pagecolorpalettes>` to a specific field of a
      table, for all fields within a table or a global configuration affecting all
@@ -428,7 +428,7 @@ description
 
 ..  confval:: description
     :name: tceform-description
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     This property sets or overrides the TCA property
     :ref:`TCA description <t3tca:columns-properties-description>`, which allows to
@@ -468,7 +468,7 @@ disabled
 
 ..  confval:: disabled
     :name: tceform-disabled
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     If set, the field is not displayed in the backend form of the record.
     However, the field can still be set by other means. For example if
@@ -515,7 +515,7 @@ disableNoMatchingValueElement
 
 ..  confval:: disableNoMatchingValueElement
     :name: tceform-disableNoMatchingValueElement
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     This property applies only to items in :ref:`TCA type=select <t3tca:columns-select>` fields.
     If a selector box value is not available among the options in the box, the default behavior
@@ -898,7 +898,7 @@ suggest.additionalSearchFields
 
 ..  confval:: suggest.additionalSearchFields
     :name: tceform-suggest-additionalSearchFields
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     Comma-separated list of fields the suggest wizard should also search in. By default the wizard looks only in the
     fields listed in the :ref:`label <t3tca:ctrl-reference-label>` and :ref:`label_alt <t3tca:ctrl-reference-label-alt>`
@@ -914,7 +914,7 @@ suggest.addWhere
 
 ..  confval:: suggest.addWhere
     :name: tceform-suggest-addWhere
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     Additional WHERE clause (with AND at the beginning).
 
@@ -947,7 +947,7 @@ suggest.cssClass
 
 ..  confval:: suggest.cssClass
     :name: tceform-suggest-cssClass
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     Add a CSS class to every list item of the result list.
 
@@ -964,7 +964,7 @@ suggest.hide
 
 ..  confval:: suggest.hide
     :name: tceform-suggest-hide
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     Hide the suggest field. Works only for single fields.
 
@@ -1101,7 +1101,7 @@ suggest.renderFunc
 
 ..  confval:: suggest.renderFunc
     :name: tceform-suggest-renderFunc
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     ..  important::
 
@@ -1122,7 +1122,7 @@ suggest.searchCondition
 
 ..  confval:: suggest.searchCondition
     :name: tceform-suggest-searchCondition
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     Additional WHERE clause (no AND needed to prepend).
 
@@ -1143,7 +1143,7 @@ suggest.searchWholePhrase
 
 ..  confval:: suggest.searchWholePhrase
     :name: tceform-suggest-searchWholePhrase
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: 0
 
     Whether to do a `LIKE=%mystring%` (searchWholePhrase = 1) or a

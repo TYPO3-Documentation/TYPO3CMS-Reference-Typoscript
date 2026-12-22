@@ -50,7 +50,7 @@ Options
 
     ..  confval:: alwaysActivePIDlist
         :name: MenuProcessor-alwaysActivePIDlist
-        :type: list of :ref:`integer <data-type-integer>` /:ref:`stdWrap <stdwrap>`
+        :type: list of :ref:`integer <data-type-integer>` / :ref:`stdWrap <stdwrap>`
 
         This is a list of page UID numbers that will always be regarded as
         active menu items and thereby automatically opened regardless of the

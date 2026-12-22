@@ -119,7 +119,7 @@ Properties
 
         ..  confval:: all
             :name: useroptions-clearCache-all
-            :type: boolean
+            :type: :ref:`boolean <data-type-boolean>`
             :default: 0
             :User TSconfig path: options.clearCache.all
 
@@ -134,7 +134,7 @@ Properties
 
         ..  confval:: pages
             :name: useroptions-clearCache-pages
-            :type: boolean
+            :type: :ref:`boolean <data-type-boolean>`
             :default: 0
             :User TSconfig path: options.clearCache.pages
 
@@ -147,7 +147,7 @@ Properties
 
     ..  confval:: clipboardNumberPads
         :name: useroptions-clipboardNumberPads
-        :type: integer (0-20)
+        :type: :ref:`integer <data-type-integer>` (0-20)
         :default: 3
 
         This allows you to enter how many pads you want on the clipboard.
@@ -291,7 +291,7 @@ Properties
 
     ..  confval:: defaultUploadFolder
         :name: useroptions-defaultUploadFolder
-        :type: string
+        :type: :ref:`string <data-type-string>`
 
         When a user uploads files they are stored in the default upload folder
         of the first file storage that user may access. The folder is used for
@@ -319,7 +319,7 @@ Properties
 
     ..  confval:: disableDelete
         :name: useroptions-disableDelete
-        :type: boolean
+        :type: :ref:`boolean <data-type-boolean>`
 
         Disables the :guilabel:`Delete` button in TCEFORMs.
 
@@ -340,7 +340,7 @@ Properties
 
     ..  confval:: dontMountAdminMounts
         :name: useroptions-dontMountAdminMounts
-        :type: boolean
+        :type: :ref:`boolean <data-type-boolean>`
 
         This options prevents the root to be mounted for an admin user.
 
@@ -353,7 +353,7 @@ Properties
 
     ..  confval:: enableBookmarks
         :name: useroptions-enableBookmarks
-        :type: boolean
+        :type: :ref:`boolean <data-type-boolean>`
         :default: 1
 
         Enables the usage of bookmarks in the backend.
@@ -396,7 +396,7 @@ Properties
 
         ..  confval:: displayColumnSelector
             :name: useroptions-file_list-displayColumnSelector
-            :type: boolean
+            :type: :ref:`boolean <data-type-boolean>`
             :default: true
             :User TSconfig path: options.file_list.displayColumnSelector
 
@@ -458,7 +458,7 @@ Properties
 
         ..  confval:: filesPerPage
             :name: useroptions-file_list-filesPerPage
-            :type: integer
+            :type: :ref:`integer <data-type-integer>`
             :default: 40
             :User TSconfig path: options.file_list.filesPerPage
 
@@ -471,7 +471,7 @@ Properties
 
         ..  confval:: primaryActions
             :name: useroptions-useroptions-file_list-primaryActions
-            :type: string
+            :type: :ref:`string <data-type-string>`
             :default: :typoscript:`view,metadata,translations,delete`
             :User TSconfig path: options.file_list.primaryActions
 
@@ -517,7 +517,7 @@ Properties
 
         ..  confval:: thumbnail.height
             :name: useroptions-file_list-thumbnail-height
-            :type: integer
+            :type: :ref:`integer <data-type-integer>`
             :default: 64
             :User TSconfig path: options.file_list.thumbnail.height
 
@@ -530,7 +530,7 @@ Properties
 
         ..  confval:: thumbnail.width
             :name: useroptions-file_list-thumbnail-width
-            :type: integer
+            :type: :ref:`integer <data-type-integer>`
             :default: 64
             :User TSconfig path: options.file_list.thumbnail.width
 
@@ -543,7 +543,7 @@ Properties
 
         ..  confval:: uploader.defaultAction
             :name: useroptions-file_list-uploader-defaultaction
-            :type: string
+            :type: :ref:`string <data-type-string>`
             :default: :typoscript:`Cancel`
             :User TSconfig path: options.file_list.uploader.defaultAction
 
@@ -643,7 +643,7 @@ Properties
 
         ..  confval:: uploadFieldsInLinkBrowser
             :name: useroptions-folderTree-uploadFieldsInLinkBrowser
-            :type: boolean
+            :type: :ref:`boolean <data-type-boolean>`
             :default: 1
             :User TSconfig path: options.folderTree.uploadFieldsInLinkBrowser
 
@@ -726,7 +726,7 @@ Properties
 
         ..  confval:: enableExportForNonAdminUser
             :name: useroptions-impexp-enableExportForNonAdminUser
-            :type: boolean
+            :type: :ref:`boolean <data-type-boolean>`
             :default: 0
             :User TSconfig path: options.impexp.enableExportForNonAdminUser
 
@@ -755,7 +755,7 @@ Properties
 
             ..  confval:: default
                 :name: useroptions-liveSearch-actions-default
-                :type: string
+                :type: :ref:`string <data-type-string>`
                 :User TSconfig path: options.liveSearch.actions.default
                 :added: 14.2
 
@@ -807,7 +807,7 @@ Properties
 
         ..  confval:: enableImportForNonAdminUser
             :name: useroptions-impexp-enableImportForNonAdminUser
-            :type: boolean
+            :type: :ref:`boolean <data-type-boolean>`
             :default: 0
             :User TSconfig path: options.impexp.enableImportForNonAdminUser
 
@@ -825,7 +825,7 @@ Properties
 
     ..  confval:: mayNotCreateEditBookmarks
         :name: useroptions-mayNotCreateEditBookmarks
-        :type: boolean
+        :type: :ref:`boolean <data-type-boolean>`
 
         If set, the user can not create or edit bookmarks.
 
@@ -835,7 +835,7 @@ Properties
 
     ..  confval:: noThumbsInEB
         :name: useroptions-noThumbsInEB
-        :type: boolean
+        :type: :ref:`boolean <data-type-boolean>`
 
         If set, then image thumbnails are not shown in the element browser.
 
@@ -881,7 +881,7 @@ Properties
 
         ..  confval:: altElementBrowserMountPoints.append
             :name: useroptions-pageTree-altElementBrowserMountPoints-append
-            :type: boolean
+            :type: :ref:`boolean <data-type-boolean>`
             :User TSconfig path: options.pageTree.altElementBrowserMountPoints.append
 
             This option allows administrators to add additional mount points
@@ -977,7 +977,7 @@ Properties
 
         ..  confval:: showDomainNameWithTitle
             :name: useroptions-pageTree-showDomainNameWithTitle
-            :type: boolean
+            :type: :ref:`boolean <data-type-boolean>`
             :User TSconfig path: options.pageTree.showDomainNameWithTitle
 
             If set, the page tree shows the base of the site in square
@@ -1002,7 +1002,7 @@ Properties
 
         ..  confval:: searchByFrontendUri
             :name: useroptions-pageTree-searchByFrontendUri
-            :type: boolean
+            :type: :ref:`boolean <data-type-boolean>`
             :User TSconfig path: options.pageTree.searchByFrontendUri
             :default: `true`
             :added: 14.2
@@ -1022,7 +1022,7 @@ Properties
 
         ..  confval:: searchInTranslatedPages
             :name: useroptions-pageTree-searchInTranslatedPages
-            :type: boolean
+            :type: :ref:`boolean <data-type-boolean>`
             :User TSconfig path: options.pageTree.searchInTranslatedPages
             :default: `true`
             :added: 14.1
@@ -1038,7 +1038,7 @@ Properties
 
         ..  confval:: showNavTitle
             :name: useroptions-pageTree-showNavTitle
-            :type: boolean
+            :type: :ref:`boolean <data-type-boolean>`
             :User TSconfig path: options.pageTree.showNavTitle
 
             If set, the navigation title is displayed in the page navigation tree
@@ -1051,7 +1051,7 @@ Properties
 
         ..  confval:: showPageIdWithTitle
             :name: useroptions-pageTree-showPageIdWithTitle
-            :type: boolean
+            :type: :ref:`boolean <data-type-boolean>`
             :User TSconfig path: options.pageTree.showPageIdWithTitle
 
             If set, the titles in the page tree will have their ID numbers printed
@@ -1063,7 +1063,7 @@ Properties
 
         ..  confval:: showPathAboveMounts
             :name: useroptions-pageTree-showPathAboveMounts
-            :type: boolean
+            :type: :ref:`boolean <data-type-boolean>`
             :User TSconfig path: options.pageTree.showPathAboveMounts
 
             If set, the user db mount path above the mount itself is shown.
@@ -1081,7 +1081,7 @@ Properties
 
     ..  confval:: passwordReset
         :name: useroptions-passwordReset
-        :type: boolean
+        :type: :ref:`boolean <data-type-boolean>`
         :default: 1
 
         If set to `0` the initiating of the password reset in the backend
@@ -1113,7 +1113,7 @@ Properties
 
     ..  confval:: saveClipboard
         :name: useroptions-saveClipboard
-        :type: boolean
+        :type: :ref:`boolean <data-type-boolean>`
 
         If set, the clipboard content will be preserved for the next login.
         Normally the clipboard content lasts only during the session.
@@ -1124,7 +1124,7 @@ Properties
 
     ..  confval:: saveDocNew
         :name: useroptions-saveDocNew
-        :type: boolean / "top"
+        :type: :ref:`boolean <data-type-boolean>` / "top"
         :default: 1
 
         If set, the edit form shows the button :guilabel:`New`. It saves the
@@ -1164,7 +1164,7 @@ Properties
 
     ..  confval:: saveDocView
         :name: useroptions-saveDocView
-        :type: boolean
+        :type: :ref:`boolean <data-type-boolean>`
         :default: 1
 
         If set, the edit form shows the button :guilabel:`View`. It saves the
@@ -1190,7 +1190,7 @@ Properties
 
     ..  confval:: showDuplicate
         :name: useroptions-showDuplicate
-        :type: boolean
+        :type: :ref:`boolean <data-type-boolean>`
         :default: 0
 
         If set, the edit form shows the button :guilabel:`Duplicate`. It saves
@@ -1220,7 +1220,7 @@ Properties
 
     ..  confval:: showHistory
         :name: useroptions-showHistory
-        :type: boolean
+        :type: :ref:`boolean <data-type-boolean>`
 
         Shows link to the history for the record in TCEFORMs.
 

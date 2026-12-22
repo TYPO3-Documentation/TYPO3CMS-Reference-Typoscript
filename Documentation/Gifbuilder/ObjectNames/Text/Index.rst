@@ -43,7 +43,7 @@ angle
 
 ..  confval:: angle
     :name: gifbuilder-text-angle
-    :type: integer
+    :type: :ref:`integer <data-type-integer>`
     :default: 0
     :Range: -90 to 90
 
@@ -61,7 +61,7 @@ antiAlias
 
 ..  confval:: antiAlias
     :name: gifbuilder-text-antiAlias
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: 1 (true)
 
     The FreeType antialiasing.
@@ -95,7 +95,7 @@ breakWidth
 
 ..  confval:: breakWidth
     :name: gifbuilder-text-breakWidth
-    :type: integer / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`integer <data-type-integer>` / :ref:`stdWrap <stdwrap>`
 
     Defines the maximum width for an object, overlapping elements will
     force an automatic line break.
@@ -108,7 +108,7 @@ doNotStripHTML
 
 ..  confval:: doNotStripHTML
     :name: gifbuilder-text-doNotStripHTML
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: 0 (false)
 
     If set, HTML tags inserted in the :ref:`text <gifbuilder-text-text>` are
@@ -145,7 +145,7 @@ fontFile
 
 ..  confval:: fontFile
     :name: gifbuilder-text-fontFile
-    :type: resource / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`resource` <data-type-resource>` / :ref:`stdWrap <stdwrap>`
     :default: Nimbus (Arial clone)
 
     The font face (TrueType :file:`*.ttf` and OpenType :file:`*.otf` fonts can be
@@ -172,7 +172,7 @@ hide
 
 ..  confval:: hide
     :name: gifbuilder-text-hide
-    :type: boolean / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`boolean <data-type-boolean>` / :ref:`stdWrap <stdwrap>`
     :default: 0 (false)
 
     If this is true, the text is **not** printed.
@@ -224,7 +224,7 @@ niceText
 
 ..  confval:: niceText
     :name: gifbuilder-text-niceText
-    :type: boolean / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`boolean <data-type-boolean>` / :ref:`stdWrap <stdwrap>`
 
     This is a very popular feature that helps to render small letters much nicer
     than the FreeType library can normally do. But it also loads the system
@@ -271,7 +271,7 @@ scaleFactor
 
 ..  confval:: niceText.scaleFactor
     :name: gifbuilder-text-niceText-scaleFactor
-    :type: integer (2-5)
+    :type: :ref:`integer <data-type-integer>` (2-5)
 
     The scaling factor.
 
@@ -283,7 +283,7 @@ sharpen
 
 ..  confval:: niceText.sharpen
     :name: gifbuilder-text-niceText-sharpen
-    :type: integer (0-99)
+    :type: :ref:`integer <data-type-integer>` (0-99)
 
     The sharpen value for the mask (after scaling). This enables you to make the
     text crisper, if it is too blurred!
@@ -342,7 +342,7 @@ splitRendering
 
 ..  confval:: splitRendering
     :name: gifbuilder-text-splitRendering
-    :type: integer / *(array of keys)*
+    :type: :ref:`integer <data-type-integer>` / *(array of keys)*
 
     Split the rendering of a string into separate processes with individual
     configurations. By this method a certain range of characters can be rendered
@@ -363,7 +363,7 @@ splitRendering
 
 ..  confval:: splitRendering.[array]
     :name: gifbuilder-text-splitRendering-array
-    :type: integer
+    :type: :ref:`integer <data-type-integer>`
 
     With keyword being [charRange, highlightWord].
 
@@ -432,7 +432,7 @@ compX
 
 ..  confval:: splitRendering.compX
     :name: gifbuilder-text-splitRendering-compX
-    :type: integer
+    :type: :ref:`integer <data-type-integer>`
 
     Additional pixel space between parts, x direction.
 
@@ -444,7 +444,7 @@ compY
 
 ..  confval:: splitRendering.compY
     :name: gifbuilder-text-splitRendering-compY
-    :type: integer
+    :type: :ref:`integer <data-type-integer>`
 
     Additional pixel space between parts, y direction.
 
@@ -456,7 +456,7 @@ text
 
 ..  confval:: text
     :name: gifbuilder-text-text
-    :type: string / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`string <data-type-string>` / :ref:`stdWrap <stdwrap>`
 
     This is text on the image file. The item is rendered only, if this string is
     not empty.
@@ -472,7 +472,7 @@ textMaxLength
 
 ..  confval:: textMaxLength
     :name: gifbuilder-text-textMaxLength
-    :type: integer
+    :type: :ref:`integer <data-type-integer>`
     :default: 100
 
     The maximum length of the :ref:`text <gifbuilder-text-text>`. This is just a
