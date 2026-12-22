@@ -58,7 +58,7 @@ TCA.
 
         ..  confval:: [group].before
             :name: mod-wizards-newContentElement-wizardItems-group-before
-            :type: string
+            :type: :ref:`string <data-type-string>`
             :Page TSconfig path: mod.wizards.newContentElement.wizardItems.[group].before
 
             Sorts [group] in front of the group given.
@@ -67,7 +67,7 @@ TCA.
 
         ..  confval:: [group].after
             :name: mod-wizards-newContentElement-wizardItems-group-after
-            :type: string
+            :type: :ref:`string <data-type-string>`
             :Page TSconfig path: mod.wizards.newContentElement.wizardItems.[group].after
 
             Sorts [group] after the group given.
@@ -103,7 +103,7 @@ TCA.
 
                 ..  confval:: iconIdentifier
                     :name: mod-wizards-newContentElement-wizardItems-group-elements-name-iconIdentifier
-                    :type: string
+                    :type: :ref:`string <data-type-string>`
                     :Page TSconfig path: mod.wizards.newContentElement.wizardItems.[group].elements.[name].iconIdentifier
 
                     The icon identifier of the icon you want to display.
@@ -112,7 +112,7 @@ TCA.
 
                 ..  confval:: iconOverlay
                     :name: mod-wizards-newContentElement-wizardItems-group-elements-name-iconOverlay
-                    :type: string
+                    :type: :ref:`string <data-type-string>`
                     :Page TSconfig path: mod.wizards.newContentElement.wizardItems.[group].elements.[name].iconOverlay
 
                     The icon identifier of the overlay icon you want to use.
@@ -159,7 +159,7 @@ TCA.
 
                 ..  confval:: before
                     :name: mod-wizards-newContentElement-wizardItems-group-elements-name-before
-                    :type: string (comma separated list)
+                    :type: :ref:`string <data-type-string>` (comma separated list)
                     :Page TSconfig path: mod.wizards.newContentElement.wizardItems.[group].elements.[name].before
                     :default: [empty string]
                     :added: 14.2
@@ -171,7 +171,7 @@ TCA.
 
                 ..  confval:: after
                     :name: mod-wizards-newContentElement-wizardItems-group-elements-name-after
-                    :type: string (comma separated list)
+                    :type: :ref:`string <data-type-string>` (comma separated list)
                     :Page TSconfig path: mod.wizards.newContentElement.wizardItems.[group].elements.[name].after
                     :default: [empty string]
                     :added: 14.2
@@ -266,7 +266,7 @@ newRecord.pages
 
 ..  confval:: newRecord.pages
     :name: mod-wizards-newRecord-pages
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     Use the following sub-properties to show or hide the specified links.
     Setting any of these properties to 0 will hide the corresponding link,

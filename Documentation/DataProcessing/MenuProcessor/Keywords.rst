@@ -32,7 +32,7 @@ special.value
 
 ..  confval:: special.value
     :name: hmenu-keywords-special-value
-    :type: integer /:ref:`stdWrap <stdwrap>`
+    :type: :ref:`integer <data-type-integer>` / :ref:`stdWrap <stdwrap>`
     :Example: :ref:`Example: Find related pages of the current page <hmenu-special-keywords-value-example>`
 
     UID of the page for which related pages by keyword should be found.
@@ -44,7 +44,7 @@ special.mode
 
 ..  confval:: special.mode
     :name: hmenu-keywords-special-mode
-    :type: string
+    :type: :ref:`string <data-type-string>`
     :default: `SYS_LASTCHANGED`
 
     Which field in the `pages` table should be used for sorting?
@@ -77,7 +77,7 @@ special.entryLevel
 
 ..  confval:: special.entryLevel
     :name: hmenu-keywords-special-entryLevel
-    :type: integer
+    :type: :ref:`integer <data-type-integer>`
 
     Where in the root line the search begins.
 
@@ -90,7 +90,7 @@ special.depth
 
 ..  confval:: special.depth
     :name: hmenu-keywords-special-depth
-    :type: integer
+    :type: :ref:`integer <data-type-integer>`
     :default: 20
 
     Same as in section :ref:`"special = updated" <hmenu-special-updated-depth>`.
@@ -102,7 +102,7 @@ special.limit
 
 ..  confval:: special.limit
     :name: hmenu-keywords-special-limit
-    :type: integer
+    :type: :ref:`integer <data-type-integer>`
     :default: 10
 
     Maximal number of items in the menu. Default is 10, maximum is 100.
@@ -114,7 +114,7 @@ special.excludeNoSearchPages
 
 ..  confval:: special.excludeNoSearchPages
     :name: hmenu-keywords-special-excludeNoSearchPages
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: false
 
     If set, pages marked `No search` are not included.
@@ -126,7 +126,7 @@ special.begin
 
 ..  confval:: special.begin
     :name: hmenu-keywords-special-begin
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     ..  TODO: What does this do?
 
@@ -137,7 +137,7 @@ special.setKeywords
 
 ..  confval:: special.setKeywords
     :name: hmenu-keywords-special-setKeywords
-    :type: string /:ref:`stdWrap <stdwrap>`
+    :type: :ref:`string <data-type-string>` / :ref:`stdWrap <stdwrap>`
 
     Lets you define the keywords manually by defining them as a comma-
     separated list. If this property is defined, it overrides the default,
@@ -150,7 +150,7 @@ special.keywordsField
 
 ..  confval:: special.keywordsField
     :name: hmenu-keywords-special-keywordsField
-    :type: string
+    :type: :ref:`string <data-type-string>`
     :default: `keywords`
 
     Defines the field in the `pages` table in which to search for the
@@ -164,7 +164,7 @@ special.keywordsField.sourceField
 
 ..  confval:: special.keywordsField.sourceField
     :name: hmenu-keywords-special-setKeywords-sourceField
-    :type: string
+    :type: :ref:`string <data-type-string>`
     :default: `keywords`
 
     Defines the field from the current page from which to take the

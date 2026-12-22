@@ -204,7 +204,7 @@ Properties
 
     ..  confval:: alwaysActivePIDlist
         :name: hmenu-alwaysActivePIDlist
-        :type: list of :ref:`integer <data-type-integer>` /:ref:`stdWrap <stdwrap>`
+        :type: list of :ref:`integer <data-type-integer>` / :ref:`stdWrap <stdwrap>`
 
         See :confval:`MenuProcessor-alwaysActivePIDlist`
 

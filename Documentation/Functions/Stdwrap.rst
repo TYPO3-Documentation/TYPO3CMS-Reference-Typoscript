@@ -850,7 +850,7 @@ Properties for parsing data
 
     ..  confval:: case
         :name: stdwrap-case
-        :type: string / :ref:`stdWrap <stdwrap>`
+        :type: :ref:`string <data-type-string>` / :ref:`stdWrap <stdwrap>`
 
         Converts case
 
@@ -1232,7 +1232,7 @@ Properties for wrapping data
 
     ..  confval:: wrapAlign
         :name: stdwrap-wrapAlign
-        :type: string / :ref:`stdWrap <stdwrap>`
+        :type: :ref:`string <data-type-string>` / :ref:`stdWrap <stdwrap>`
         :Allowed values: :typoscript:`left`, :typoscript:`center`, :typoscript:`right`
 
         Wraps content with :typoscript:`<div style=text-align:[*value*];"> | </div>`

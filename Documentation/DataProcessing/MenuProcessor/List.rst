@@ -29,7 +29,7 @@ Properties
 
 ..  confval:: special.value
     :name: hmenu-list-special-value
-    :type: list of page IDs /:ref:`stdWrap <stdwrap>`
+    :type: list of page IDs / :ref:`stdWrap <stdwrap>`
     :default: 0
 
     This will generate a menu with the two pages (uid=35 and uid=56)

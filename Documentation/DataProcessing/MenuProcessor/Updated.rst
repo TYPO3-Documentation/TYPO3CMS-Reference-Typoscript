@@ -34,7 +34,7 @@ special.value
 
 ..  confval:: special.value
     :name: hmenu-updated-special-value
-    :type: list of page IDs /:ref:`stdWrap <stdwrap>`
+    :type: list of page IDs / :ref:`stdWrap <stdwrap>`
 
     This will generate a menu of the most recently updated pages from the
     branches in the tree starting with the UIDs (uid=35 and uid=56)
@@ -54,7 +54,7 @@ special.mode
 
 ..  confval:: special.mode
     :name: hmenu-updated-special-mode
-    :type: string
+    :type: :ref:`string <data-type-string>`
     :default: `SYS_LASTCHANGED`
 
     The field in the database, which should be used to get the information
@@ -90,7 +90,7 @@ special.depth
 
 ..  confval:: special.depth
     :name: hmenu-updated-special-depth
-    :type: integer
+    :type: :ref:`integer <data-type-integer>`
     :default: 20
 
     Defines the tree depth.
@@ -109,7 +109,7 @@ special.beginAtLevel
 
 ..  confval:: special.beginAtLevel
     :name: hmenu-updated-special-beginAtLevel
-    :type: integer
+    :type: :ref:`integer <data-type-integer>`
     :default: 0
 
     Determines starting level for the page trees generated based on .value
@@ -128,7 +128,7 @@ special.maxAge
 
 ..  confval:: special.maxAge
     :name: hmenu-updated-special-maxAge
-    :type: integer :ref:`+calc <objects-calc>`
+    :type: :ref:`integer <data-type-integer>` :ref:`+calc <objects-calc>`
 
     Only show pages, whose update-date *at most* lies this number of
     seconds in the past. Or with other words: Pages with update-dates
@@ -144,7 +144,7 @@ special.limit
 
 ..  confval:: special.limit
     :name: hmenu-updated-special-limit
-    :type: integer
+    :type: :ref:`integer <data-type-integer>`
     :default: 10
 
     Maximal number of items in the menu. Default is 10, max is 100.
@@ -156,7 +156,7 @@ special.excludeNoSearchPages
 
 ..  confval:: special.excludeNoSearchPages
     :name: hmenu-updated-special-excludeNoSearchPages
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: `false`
 
     If set, pages marked `No search` are not included.

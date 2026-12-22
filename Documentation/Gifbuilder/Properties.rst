@@ -49,7 +49,7 @@ charRangeMap
 
 ..  confval:: charRangeMap.[array]
     :name: gifbuilder-properties-charRangeMap-array
-    :type: string
+    :type: :ref:`string <data-type-string>`
 
     Basename of font file to match for this configuration. Notice that
     only the *filename* of the font file is used - the path is stripped
@@ -215,7 +215,7 @@ speed
 
 ..  confval:: speed
     :name: gifbuilder-properties-speed
-    :type: integer
+    :type: :ref:`integer <data-type-integer>`
 
     Set the "speed" for files in format AVIF (See
     https://www.php.net/manual/en/function.imageavif.php for more details).
@@ -228,7 +228,7 @@ transparentBackground
 
 ..  confval:: transparentBackground
     :name: gifbuilder-properties-transparentBackground
-    :type: boolean / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`boolean <data-type-boolean>` / :ref:`stdWrap <stdwrap>`
 
     Set this flag to render the background transparent. TYPO3 makes the
     color found at position 0,0 of the image (upper left corner) transparent.
@@ -258,7 +258,7 @@ closest
 
 ..  confval:: transparentColor.closest
     :name: gifbuilder-properties-transparentColor-closest
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     This will allow for the closest color to be matched instead. You may
     need this, if your image is not guaranteed "clean".

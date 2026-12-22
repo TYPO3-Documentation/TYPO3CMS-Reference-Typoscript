@@ -60,7 +60,7 @@ clearCache_disable
 
 ..  confval:: clearCache_disable
     :name: tcemain-clearCache_disable
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     If set, then the automatic clearing of page cache when records are edited etc. is disabled.
     This also disables the significance of the two options
@@ -75,7 +75,7 @@ clearCache_pageGrandParent
 
 ..  confval:: clearCache_pageGrandParent
     :name: tcemain-clearCache_pageGrandParent
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     If set, then the grand parent of a page being edited will have the page cache cleared.
 
@@ -87,7 +87,7 @@ clearCache_pageSiblingChildren
 
 ..  confval:: clearCache_pageSiblingChildren
     :name: tcemain-clearCache_pageSiblingChildren
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     If set, then children of all siblings of a page being edited will have the page cache cleared.
 
@@ -101,7 +101,7 @@ disableHideAtCopy
 
 ..  confval:: disableHideAtCopy
     :name: tcemain-disableHideAtCopy
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     Disables the :ref:`hideAtCopy TCA feature <t3tca:ctrl-reference-hideatcopy>` if
     configured for the table.
@@ -147,7 +147,7 @@ disablePrependAtCopy
 
 ..  confval:: disablePrependAtCopy
     :name: tcemain-disablePrependAtCopy
-    :type: boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     Disable the :ref:`prependAtCopy TCA feature <t3tca:ctrl-reference-prependatcopy>` if
     configured for the table.
@@ -593,7 +593,7 @@ translateToMessage
 
 ..  confval:: translateToMessage
     :name: tcemain-translateToMessage
-    :type: string
+    :type: :ref:`string <data-type-string>`
     :default: `Translate to %s:`
 
     Defines the string that will be prepended to some field values if you copy an element to another

@@ -39,7 +39,7 @@ Properties
 
     ..  confval:: special.value
         :name: hmenu-browse-special-value
-        :type: integer /:ref:`stdWrap <stdwrap>`
+        :type: :ref:`integer <data-type-integer>` / :ref:`stdWrap <stdwrap>`
         :default: current page ID
 
         The default value can be overridden with a different page ID as starting
@@ -96,7 +96,7 @@ Properties
 
     ..  confval:: special.items.prevnextToSection
         :name: hmenu-browse-special-items-prevnextToSection
-        :type: boolean
+        :type: :ref:`boolean <data-type-boolean>`
         :default: false
 
         If set, the `prev` and `next` navigation will jump to the next section
@@ -108,7 +108,7 @@ Properties
 
     ..  confval:: special.excludeNoSearchPages
         :name: hmenu-browse-special-excludeNoSearchPages
-        :type: boolean
+        :type: :ref:`boolean <data-type-boolean>`
         :default: false
 
         If set, pages marked with the `no search` checkbox will be excluded from the menu.
