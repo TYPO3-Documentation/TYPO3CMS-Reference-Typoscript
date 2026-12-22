@@ -202,7 +202,7 @@ Properties
 
     ..  confval:: bodyTag
         :name: page-bodyTag
-        :type: string
+        :type: :ref:`string <data-type-string>`
         :default: `<body>`
         :Example: :ref:`Set a class on the body tag <setup-page-bodytag-example>`
 
@@ -297,7 +297,7 @@ Properties
 
     ..  confval:: headTag
         :name: page-headTag
-        :type: string / :ref:`stdWrap <stdwrap>`
+        :type: :ref:`string <data-type-string>` / :ref:`stdWrap <stdwrap>`
         :default: `<head>`
 
         Head-tag if alternatives are wanted
@@ -741,7 +741,7 @@ Properties
 
     ..  confval:: typeNum
         :name: page-typeNum
-        :type: :ref:`integer <data-type-integer>`
+        :type: :ref:`string <data-type-string>`
         :default: 0
 
         :Examples:
