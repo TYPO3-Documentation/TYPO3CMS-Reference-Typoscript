@@ -85,18 +85,19 @@ Properties
         hide fields in the :guilabel:`User Settings` module, using `setup.fields.[fieldName].disabled = 1`.
 
         You can find the names of the fields in the :guilabel:`Configuration`
-        module. Open the tree
-        :guilabel:`$GLOBALS['TCA'] (Table configuration array)` and go to
+        module, in the
+        :guilabel:`$GLOBALS['TCA'] (Table configuration array)` tree under
         `be_users` > `columns` > `user_settings` > `columns`.
-        Fields that an extension adds with the deprecated
-        `$GLOBALS['TYPO3_USER_SETTINGS']` array are in the tree
-        :guilabel:`$GLOBALS['TYPO3_USER_SETTINGS'] (User Settings Configuration)`.
+        Fields that extensions add using the deprecated
+        `$GLOBALS['TYPO3_USER_SETTINGS']` array are in the
+        :guilabel:`$GLOBALS['TYPO3_USER_SETTINGS'] (User Settings Configuration)`
+        tree.
 
         ..  versionchanged:: 14.2
             :changelog: feature-108843-1738600001
 
             The fields of the :guilabel:`User Settings` module are defined in
-            the TCA of the table `be_users`.
+            the TCA of the `be_users` table.
 
         Example:
 
