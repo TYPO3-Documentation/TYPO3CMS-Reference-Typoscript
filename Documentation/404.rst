@@ -119,11 +119,11 @@ Prefixing of resource links in the page content removed
 ..  versionchanged:: 14.0
     :changelog: breaking-108114-1763085569
 
-The property
+The
 `config.absRefPrefix <https://docs.typo3.org/permalink/t3tsref:confval-config-absrefprefix>`_
-still exists. TYPO3 adds its prefix when it generates the URL of a file or a
-resource. TYPO3 no longer searches the finished page content for links to
-resources and adds the prefix to them.
+property still exists and its prefix is added when TYPO3 generates the URL of a
+file or a resource. However, TYPO3 no longer searches the finished page content
+for links to resources in order to add the prefix to them.
 
 Instances should check the rendered frontend for broken links after upgrading
 to TYPO3 v14 and substitute hard coded link generation with proper API calls,

@@ -89,27 +89,27 @@ Properties of 'config'
         :default: `auto`
         :Example: `Prefix the URLs of files and resources <https://docs.typo3.org/permalink/t3tsref:setup-config-absrefprefix>`_
 
-        TYPO3 adds this string in front of the relative URLs of files and
-        resources that it generates in the frontend. Examples are the public
+        This string is added in front of the relative URLs of files and
+        resources that TYPO3 generates in the frontend, for example the public
         URLs of files in a local storage, the :html:`src` attribute of images and
         the URLs of extension resources.
 
         :typoscript:`config.absRefPrefix = auto` adds the web path of the
         TYPO3 installation, for example `/`. If TYPO3 runs in a sub-folder,
-        the path includes the sub-folder. TYPO3 uses `auto` when the property
+        the path includes the sub-folder. `auto` is also used if the property
         is not set.
 
         If `config.forceAbsoluteUrls <https://docs.typo3.org/permalink/t3tsref:confval-config-forceabsoluteurls>`_
-        is enabled, TYPO3 adds the site URL instead. Then
+        is enabled, the site URL is added instead and
         :typoscript:`absRefPrefix` has no effect.
 
         ..  versionchanged:: 14.0
             :changelog: breaking-108114-1763085569
 
             TYPO3 no longer searches the finished page content for links to
-            resources to add the prefix to them. Code that builds a link to a
-            resource itself must create the final URL, for example with the
-            URI and asset related Fluid ViewHelpers.
+            resources in order to add the prefix to them. If your own code
+            builds a link to a resource, it must create the final URL, for
+            example using the URI and asset related Fluid ViewHelpers.
 
     ..  rubric:: additionalHeaders
 
@@ -359,8 +359,8 @@ Properties of 'config'
         :type: :ref:`string <data-type-string>`
 
         If set, then a document type declaration (and an XML prologue) will be
-        generated. Set one of the following keywords. For any other value,
-        TYPO3 renders the HTML5 doctype.
+        generated. If the value is not one of the following keywords, the HTML5
+        doctype is rendered:
 
         `xhtml_trans`
             for the XHTML 1.0 Transitional doctype.
@@ -1121,14 +1121,14 @@ Properties of 'config'
         :name: config-xmlprologue
         :type: :ref:`string <data-type-string>`
 
-        If empty (not set), TYPO3 sets the XML prologue that belongs to the
+        If empty (not set), the XML prologue depends on the
         `doctype <https://docs.typo3.org/permalink/t3tsref:confval-config-doctype>`_:
 
         *   XML 1.1 for `xhtml_11` and `xhtml+rdfa_10`
         *   XML 1.0 for the other XHTML doctypes
         *   No prologue for `html5` and `none`
 
-        For example, the XML 1.0 prologue is:
+        This is the XML 1.0 prologue:
 
         ..  code-block:: none
             :caption: Output
@@ -1138,12 +1138,12 @@ Properties of 'config'
         The value can also be one of these keywords:
 
         `xml_10`, `xml_11`
-            The same as an empty value. These keywords do not choose the XML
-            version.
+            The same as an empty value. The XML version depends on the doctype,
+            not on the keyword.
         `none`
             The XML prologue is *not* set.
 
-        Any other string is used as the XML prologue itself. To get a fixed
+        Any other string is used as the XML prologue itself. To use a fixed
         XML version, set the complete prologue as a string.
 
 ..  _setup-config-examples:
@@ -1163,21 +1163,21 @@ Prefix the URLs of files and resources
 Demonstrates:
     *   :confval:`config.absRefPrefix <config-absrefprefix>`
 
-Start the URLs of files and resources with a "/":
+This adds a "/" in front of the URLs of files and resources:
 
 ..  code-block:: typoscript
     :caption: EXT:my_sitepackage/Configuration/Sets/Main/setup.typoscript
 
     config.absRefPrefix = /
 
-Start the URLs of files and resources with the path of a sub-folder:
+This adds the path of a sub-folder in front of the URLs of files and resources:
 
 ..  code-block:: typoscript
     :caption: EXT:my_sitepackage/Configuration/Sets/Main/setup.typoscript
 
     config.absRefPrefix = /some-subsite/
 
-Start the URLs of files and resources with a domain:
+This adds a domain in front of the URLs of files and resources:
 
 ..  code-block:: typoscript
     :caption: EXT:my_sitepackage/Configuration/Sets/Main/setup.typoscript
