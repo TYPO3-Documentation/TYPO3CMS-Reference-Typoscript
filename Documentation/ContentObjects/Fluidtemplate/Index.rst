@@ -479,8 +479,9 @@ Migration from `FLUIDTEMPLATE` to `PAGEVIEW`
     :language: typoscript
     :caption: After migration, EXT:my_sitepackage/Configuration/Sets/Main/setup.typoscript
 
-In Fluid, the pageUid is available as :fluid:`{page.uid}` and pageTitle
-as :fluid:`{page.title}`, the subtitle with :fluid:`{page.subtitle}`.
+In Fluid, the pageUid is available as :fluid:`{page.id}`, the pageTitle as
+:fluid:`{page.pageRecord.title}` and the subtitle as
+:fluid:`{page.pageRecord.subtitle}`.
 
 In this example some Fluid templates have to be moved:
 
