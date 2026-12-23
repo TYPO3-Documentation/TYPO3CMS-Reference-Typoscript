@@ -168,17 +168,18 @@ References with "=<"
 
     The reference operator :typoscript:`=<` is not a general syntax construct.
     Even though the TypoScript and TSconfig backend modules show usages of
-    the operator, it is only resolved in two places of frontend TypoScript:
+    the operator, it is only resolved in two places in frontend TypoScript:
 
-    *   For a content object, in any path. Examples are
-        :typoscript:`tt_content.text =< lib.contentElement` and
+    *   In content objects, in any path, for example
+        :typoscript:`tt_content.text =< lib.contentElement` or
         :typoscript:`page.10 =< lib.myContent`.
-    *   For the property
-        `stdWrap.parseFunc <https://docs.typo3.org/permalink/t3tsref:stdwrap-parsefunc>`_.
+    *   In the
+        `stdWrap.parseFunc <https://docs.typo3.org/permalink/t3tsref:stdwrap-parsefunc>`_
+        property.
 
-    The operator is not resolved for other properties, and not in TSconfig.
-    For the content elements in :typoscript:`tt_content`, you are encouraged
-    to use it for performance reasons.
+    The operator is not resolved in other properties or in TSconfig. For the
+    content elements in :typoscript:`tt_content`, you are encouraged to use it
+    for performance reasons.
 
 In the context of frontend TypoScript, it is possible to create
 references from one identifier path to another for a content object.
