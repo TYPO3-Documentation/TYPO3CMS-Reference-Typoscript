@@ -83,7 +83,23 @@ Properties
 
         On top of being able to set default values or override them, it is also possible to
         hide fields in the :guilabel:`User Settings` module, using `setup.fields.[fieldName].disabled = 1`.
-        You can find the names of the fields in the :guilabel:`Configuration` module by browsing the "User Settings" array, example:
+
+        You can find the names of the fields in the :guilabel:`Configuration`
+        module, in the
+        :guilabel:`$GLOBALS['TCA'] (Table configuration array)` tree under
+        `be_users` > `columns` > `user_settings` > `columns`.
+        Fields that extensions add using the deprecated
+        `$GLOBALS['TYPO3_USER_SETTINGS']` array are in the
+        :guilabel:`$GLOBALS['TYPO3_USER_SETTINGS'] (User Settings Configuration)`
+        tree.
+
+        ..  versionchanged:: 14.2
+            :changelog: feature-108843-1738600001
+
+            The fields of the :guilabel:`User Settings` module are defined in
+            the TCA of the `be_users` table.
+
+        Example:
 
         ..  literalinclude:: _properties.typoscript
             :caption: EXT:my_sitepackage/Configuration/user.tsconfig
