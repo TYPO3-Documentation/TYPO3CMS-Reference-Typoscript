@@ -385,7 +385,7 @@ See also:
 
 *   :ref:`CONTENT <cobj-content>`: for more complete examples with :typoscript:`select`
     and rendering the output with :typoscript:`renderObj`
-*   :ref:`Wrap <data-type-wrap>`: enclosing results within text, used in some of the
+*   :ref:`wrap <data-type-wrap>`: enclosing results within text, used in some of the
     examples above
 *   :ref:`stdWrap <stdwrap>`: for more functionality, can be used in some of the properties,
     such as :typoscript:`pidInList`, :typoscript:`selectFields` etc.

@@ -214,7 +214,7 @@ wrap
 
 ..  confval:: wrap
     :name: typolink-wrap
-    :type: :ref:`Wrap <data-type-wrap>` / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`wrap <data-type-wrap>` / :ref:`stdWrap <stdwrap>`
 
     Wraps the links.
 

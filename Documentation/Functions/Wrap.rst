@@ -2,7 +2,7 @@
 ..  _data-type-wrap:
 
 ====
-Wrap
+wrap
 ====
 
 ..  confval:: wrap

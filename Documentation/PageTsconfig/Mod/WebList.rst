@@ -436,7 +436,7 @@ itemsLimitPerTable
 
 ..  confval:: itemsLimitPerTable
     :name: mod-web-list-itemsLimitPerTable
-    :type:  positive integer
+    :type: :ref:`positive integer <data-type-positive-integer>`
     :default: 20
 
     Set the default maximum number of items to show per table.
@@ -465,7 +465,7 @@ itemsLimitSingleTable
 
 ..  confval:: itemsLimitSingleTable
     :name: mod-web-list-itemsLimitSingleTable
-    :type:  positive integer
+    :type: :ref:`positive integer <data-type-positive-integer>`
     :default: 100
 
     Set the default maximum number of items to show in single table view.
@@ -494,7 +494,7 @@ listOnlyInSingleTableView
 
 ..  confval:: listOnlyInSingleTableView
     :name: mod-web-list-listOnlyInSingleTableView
-    :type:  boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: 0
 
     If set, the default view will not show the single records inside a
@@ -544,7 +544,7 @@ noCreateRecordsLink
 
 ..  confval:: noCreateRecordsLink
     :name: mod-web-list-noCreateRecordsLink
-    :type:  boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: 0
 
     If set, the link "Create new record" is hidden.
@@ -572,7 +572,7 @@ noExportRecordsLinks
 
 ..  confval:: noExportRecordsLinks
     :name: mod-web-list-noExportRecordsLinks
-    :type:  boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: 0
 
     If set, the :guilabel:`Export` button of the system extension
@@ -640,7 +640,7 @@ table.[tableName].hideTable
 
 ..  confval:: table.[tableName].hideTable
     :name: mod-web-list-table-tableName-hideTable
-    :type:  boolean
+    :type: :ref:`boolean <data-type-boolean>`
     :default: 0
 
     If set to non-zero, the table is hidden. If it is zero, table is shown
@@ -667,7 +667,7 @@ table.[tableName].displayColumnSelector
 
 ..  confval:: table.[tableName].displayColumnSelector
     :name: mod-web-list-table-tableName-displayColumnSelector
-    :type:  boolean
+    :type: :ref:`boolean <data-type-boolean>`
 
     If set to false, the column selector in the title row of the specified
     table gets hidden. If the column selectors have been disabled globally

@@ -163,7 +163,7 @@ wrapNonWrappedLines
 
 ..  confval:: wrapNonWrappedLines
     :name: encapslines-wrapNonWrappedLines
-    :type: :ref:`wrap <stdwrap-wrap>`
+    :type: :ref:`wrap <data-type-wrap>`
 
     Wrapping for non-encapsulated lines
 

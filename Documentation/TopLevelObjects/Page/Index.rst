@@ -761,7 +761,7 @@ Properties
 
     ..  confval:: wrap
         :name: page-wrap
-        :type: :ref:`Wrap <data-type-wrap>`
+        :type: :ref:`wrap <data-type-wrap>`
 
         Wraps the content of the cObject array.
 

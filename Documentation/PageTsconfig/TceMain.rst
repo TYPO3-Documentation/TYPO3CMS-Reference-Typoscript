@@ -452,7 +452,7 @@ groupid
 
 ..  confval:: permissions.groupid
     :name: tcemain-permissions-groupid
-    :type: positive integer or string
+    :type: :ref:`positive integer <data-type-positive-integer>` or string
 
     By default the owner group of a newly created page is set to the main group
     of the backend user creating the page.
@@ -519,7 +519,7 @@ userid
 
 ..  confval:: permissions.userid
      :name: tcemain-permissions-userid
-     :type: positive integer or string
+     :type: :ref:`positive integer <data-type-positive-integer>` or string
 
     By default the owner of a newly created page is the user that created or
     copied the page.

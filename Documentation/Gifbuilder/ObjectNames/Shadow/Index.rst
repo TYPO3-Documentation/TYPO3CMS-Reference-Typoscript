@@ -94,7 +94,7 @@ textObjNum
 
 ..  confval:: textObjNum
     :name: gifbuilder-shadow-textObjNum
-    :type: positive integer / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`positive integer <data-type-positive-integer>` / :ref:`stdWrap <stdwrap>`
 
     Must point to the :ref:`TEXT <gifbuilder-text>` object, if these shadow
     properties are not properties to a TEXT object directly ("stand-alone

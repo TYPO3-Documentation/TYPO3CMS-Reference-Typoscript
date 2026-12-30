@@ -110,7 +110,7 @@ textObjNum
 
 ..  confval:: textObjNum
     :name: _gifbuilder-emboss-textObjNum
-    :type: positive integer / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`positive integer <data-type-positive-integer>` / :ref:`stdWrap <stdwrap>`
 
     Must point to the :ref:`TEXT <gifbuilder-text>` object, if these
     :typoscript:`EMBOSS` properties are not properties to a TEXT object directly
