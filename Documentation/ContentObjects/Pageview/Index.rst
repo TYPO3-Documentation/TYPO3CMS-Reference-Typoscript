@@ -302,7 +302,7 @@ Properties
 
     ..  confval:: paths.[priority]
         :name: pageview-paths
-        :type: :ref:`path <data-type-path>` with :ref:`stdWrap <stdwrap>`
+        :type: :ref:`path <data-type-path>`
         :Example: :ref:`Example: Define a path that contains all templates <cobj-pageview-paths-example>`, :ref:`Example: Define fallbacks for a template paths <cobj-pageview-paths-example-extended>`
 
         Sets an array of paths for the Fluid templates, usually
