@@ -4,8 +4,8 @@ lib.myExtensionPlugin {
   vendorName = MyVendor
   extensionName = MyExtension
   pluginName = MyPlugin
-  view =< plugin.tx_myextension.view
+  view < plugin.tx_myextension.view
   view.partialRootPaths.10 = fileadmin/Resources/Private/Partials/
   view.templateRootPaths.10 = fileadmin/Resources/Private/Templates/
-  settings =< plugin.tx_myextension.settings
+  settings < plugin.tx_myextension.settings
 }
