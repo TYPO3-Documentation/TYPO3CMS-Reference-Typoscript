@@ -116,7 +116,7 @@ Properties of 'config'
     ..  confval:: additionalHeaders
         :name: config-additionalheaders
         :type: numerically indexed array of "HTTP header entries".
-        :Example: :ref:`config.absRefPrefix removed from frontend TypoScript <setup-config-additionalheaders>`
+        :Example: `Send additional HTTP headers <https://docs.typo3.org/permalink/t3tsref:setup-config-additionalheaders>`_
 
         :typoscript:`config.additionalHeaders` allows additional HTTP headers
         to be configured. An entry has the following structure:
@@ -1183,6 +1183,24 @@ This adds a domain in front of the URLs of files and resources:
     :caption: EXT:my_sitepackage/Configuration/Sets/Main/setup.typoscript
 
     config.absRefPrefix = https://example.org/
+
+..  _setup-config-additionalheaders:
+
+Send additional HTTP headers
+----------------------------
+
+Demonstrates:
+    *   :confval:`config.additionalHeaders <config-additionalHeaders>`
+
+Each entry contains the name and the value of the header, separated by a colon:
+
+..  literalinclude:: _codesnippets/_additionalheaders.typoscript
+    :caption: EXT:my_sitepackage/Configuration/Sets/Main/setup.typoscript
+
+A page that returns JSON sets its own content type:
+
+..  literalinclude:: _codesnippets/_additionalheadersJson.typoscript
+    :caption: EXT:my_extension/Configuration/Sets/Main/setup.typoscript
 
 ..  _setup-config-cache:
 
