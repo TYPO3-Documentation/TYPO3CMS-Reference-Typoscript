@@ -1,5 +1,5 @@
-[siteLanguage("fallbackType") == "strict"]
-page.10.value = This site has a strict language fallback
+[siteLanguage("languageMode").value == "free"]
+page.10.value = This site language does not use overlays
 [END]
 
 [siteLanguage("title") == "Italy"]

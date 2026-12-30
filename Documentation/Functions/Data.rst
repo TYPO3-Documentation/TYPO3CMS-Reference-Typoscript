@@ -970,6 +970,12 @@ siteLanguage
     :typoscript:`languageId`
         The language mapped to the ID of the site language.
 
+    :typoscript:`languageMode`
+        ..  versionadded:: 15.0
+            :changelog: feature-111386-1794243726
+
+        The language mode of this language, `overlays` or `free`.
+
     :typoscript:`locale`
         ..  versionchanged:: 12.3
             The :typoscript:`locale` property in typoscript can be subdivided
