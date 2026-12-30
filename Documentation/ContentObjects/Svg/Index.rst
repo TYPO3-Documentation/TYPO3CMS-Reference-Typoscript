@@ -94,7 +94,7 @@ stdWrap
 
 ..  confval:: stdWrap
     :name: svg-stdWrap
-    :type: :ref:`->stdWrap <stdwrap>`
+    :type: :ref:`stdWrap <stdwrap>`
 
 
 ..  _cobj-svg-examples:

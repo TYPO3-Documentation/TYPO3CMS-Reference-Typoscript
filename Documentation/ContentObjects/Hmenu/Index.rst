@@ -224,7 +224,7 @@ Properties
 
     ..  confval:: if
         :name: hmenu-if
-        :type: :ref:`->if <if>`
+        :type: :ref:`if <if>`
 
         If "if" returns false, the menu is not generated.
 
@@ -244,7 +244,7 @@ Properties
 
     ..  confval:: stdWrap
         :name: hmenu-stdWrap
-        :type: :ref:`->stdWrap <stdwrap>`
+        :type: :ref:`stdWrap <stdwrap>`
 
         (Executed after ".wrap".)
 

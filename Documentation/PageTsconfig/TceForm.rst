@@ -990,7 +990,7 @@ suggest.maxPathTitleLength
 
 ..  confval:: suggest.maxPathTitleLength
     :name: tceform-suggest-maxPathTitleLength
-    :type: positive integer
+    :type: :ref:`positive integer <data-type-positive-integer>`
 
     Maximum number of characters to display when a path element is too long.
 
@@ -1015,7 +1015,7 @@ suggest.minimumCharacters
 
 ..  confval:: suggest.minimumCharacters
     :name: tceform-suggest-minimumCharacters
-    :type: positive integer
+    :type: :ref:`positive integer <data-type-positive-integer>`
     :default: 2
 
     Minimum number of characters needed to start the search. Works only for single fields.
@@ -1042,7 +1042,7 @@ suggest.pidDepth
 
 ..  confval:: suggest.pidDepth
     :name: tceform-suggest-pidDepth
-    :type: positive integer
+    :type: :ref:`positive integer <data-type-positive-integer>`
 
     Expand pidList by this number of levels. Only has an effect, if pidList has a value.
 

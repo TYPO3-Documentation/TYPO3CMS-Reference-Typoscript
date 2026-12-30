@@ -67,7 +67,7 @@ if
 
 ..  confval:: if
     :name: coa-if
-    :type: :ref:`->if <if>`
+    :type: :ref:`if <if>`
 
     If `if` returns false, the COA is **not** rendered.
 
@@ -78,7 +78,7 @@ stdWrap
 
 ..  confval:: stdWrap
     :name: coa-stdWrap
-    :type: :ref:`->stdWrap <stdwrap>`
+    :type: :ref:`stdWrap <stdwrap>`
 
     Executed on all rendered cObjects after property :ref:`wrap <cobj-coa-wrap>`.
 
