@@ -141,6 +141,18 @@ TypoScript record.
     ..  figure:: /Images/GeneratedScreenshots/TypoScriptModule/IncludeTypoScriptSet.png
         :alt: "Include TypoScript sets" by choosing from the "Available items"
 
+..  versionchanged:: 15.0
+    :changelog: important-110641
+
+    Before, TYPO3 included a TypoScript set again each time the list contained
+    it. If you relied on a second inclusion to override another TypoScript set,
+    move the override to the :guilabel:`Constants` or :guilabel:`Setup` field
+    of the record.
+
+TYPO3 includes each TypoScript set only once per TypoScript record, at the
+position of its first occurrence. For example, TYPO3 processes the list `A,B,A`
+as `A,B`. Another TypoScript record can include the same TypoScript set again.
+
 ..  tip::
     The section :ref:`Provide frontend TypoScript in a TYPO3 extension <extdev-add-typoscript>` explains how extension
     developers can make TypoScript available for inclusion in their
