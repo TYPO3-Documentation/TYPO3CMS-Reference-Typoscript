@@ -40,7 +40,6 @@ TypoScriptFrontendController, TSFE
 See also: `TypoScriptFrontendController, TSFE <https://docs.typo3.org/permalink/t3tsref:typoscript-frontend-controller@v13>`_
 
 ..  _not-found-v14-absrefprefix-content-replacement:
-..  _setup-config-additionalheaders:
 
 Prefixing of resource links in the page content removed
 -------------------------------------------------------

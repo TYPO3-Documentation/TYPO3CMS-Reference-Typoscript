@@ -1,0 +1,13 @@
+json = PAGE
+json {
+  typeNum = 1617455215
+  10 = EXTBASEPLUGIN
+  10 {
+    extensionName = MyExtension
+    pluginName = MyJsonPlugin
+  }
+  config {
+    disableAllHeaderCode = 1
+    additionalHeaders.10.header = Content-Type: application/json
+  }
+}
