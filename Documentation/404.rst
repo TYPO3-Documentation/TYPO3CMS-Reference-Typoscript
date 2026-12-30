@@ -79,6 +79,46 @@ Page TSconfig v15 changes
         -mod.web_list.disableSearchBox = 1
         +mod.web_list.enableSearchBox = deactivated
 
+..  _not-found-v15-typoscript:
+
+Frontend TypoScript v15 changes
+-------------------------------
+
+..  _data-type-gettext-global:
+
+getText type `global` removed
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+..  confval:: global
+    :name: data-global
+    :Syntax: global : [variable]
+    :removed: 15.0 breaking-111521-1795723709
+
+    The type now returns an empty string, without an error or a deprecation
+    notice. Use the type for the information that you need instead:
+
+    *   `request <https://docs.typo3.org/permalink/t3tsref:data-type-gettext-request>`_
+        for request attributes, query parameters, and the parsed body
+    *   `context <https://docs.typo3.org/permalink/t3tsref:data-type-gettext-context>`_
+        for the date, the frontend user, or the language
+    *   `site <https://docs.typo3.org/permalink/t3tsref:data-type-site>`_,
+        `siteLanguage <https://docs.typo3.org/permalink/t3tsref:data-type-sitelanguage>`_,
+        and `siteSettings <https://docs.typo3.org/permalink/t3tsref:data-type-sitesettings>`_
+        for the site configuration
+    *   `getIndpEnv <https://docs.typo3.org/permalink/t3tsref:data-type-gettext-getindpenv>`_
+        and `getEnv <https://docs.typo3.org/permalink/t3tsref:data-type-gettext-getenv>`_
+        for server and environment information
+
+    If you need a value from :php:`$GLOBALS['TYPO3_CONF_VARS']` in the
+    frontend, provide it as a
+    `site setting <https://docs.typo3.org/permalink/t3coreapi:sitehandling-settings>`_:
+
+    ..  code-block:: diff
+        :caption: EXT:my_sitepackage/Configuration/Sets/Main/setup.typoscript
+
+        -page.10.data = global : TYPO3_CONF_VARS|SYS|sitename
+        +page.10.data = siteSettings : mySitepackage.siteName
+
 ..  _not-found-v14:
 
 TYPO3 v14
