@@ -258,7 +258,7 @@ includeRecordsWithoutDefaultTranslation
     Set the option to `0` or `1` to decide it yourself:
 
     ..  code-block:: typoscript
-        :caption: EXT:my_sitepackage/Configuration/Sets/MySet/setup.typoscript
+        :caption: EXT:my_sitepackage/Configuration/Sets/Main/setup.typoscript
 
         lib.translatedNews = CONTENT
         lib.translatedNews {
