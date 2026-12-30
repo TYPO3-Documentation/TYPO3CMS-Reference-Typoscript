@@ -28,7 +28,7 @@ Options
     ..  confval:: as
         :name: SiteLanguageProcessor-as
         :type: :ref:`string <data-type-string>`
-        :default: "site"
+        :default: "siteLanguage"
 
         The variable name to be used in the Fluid template.
 
