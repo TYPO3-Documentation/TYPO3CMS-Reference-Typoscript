@@ -15,9 +15,9 @@ TypoScript backend module
     recommended to keep TypoScript in the backend in TYPO3.
 
 TypoScript can be stored in a database record or in a file. Storing it in a file
-is recommended as you can keep it under version control, deploy it etc.
+is recommended as you can keep it under version control, deploy it, etc.
 
-To store your TypoScript in a file, you can use your site set as
+To store your TypoScript in a file, use your site set as a
 :ref:`TypoScript provider <t3coreapi:site-sets-typoscript>` or store the
 TypoScript in a :ref:`custom site package <t3sitepackage:start>`. Use
 the :ref:`Submodule "Active TypoScript" <submodule-active-typoscript>` to analyze how the TypoScript is
@@ -35,7 +35,7 @@ stored in the database in table `sys_template`).
 Submodule "TypoScript records overview"
 =======================================
 
-This submodule shows all pages that contain TypoScript either by having
+This submodule shows all pages that contain TypoScript, either by having
 a TypoScript record or by having a
 :ref:`Site Set TypoScript provider <t3coreapi:site-sets-typoscript>`.
 
@@ -44,7 +44,7 @@ a TypoScript record or by having a
         TypoScript and the columns "Page title", "TypoScript definitions",
         "Site set", and "Marked as root"
 
-If TypoScript was added by a record, it is linked.
+If TypoScript is added by a record, the link is clickable.
 
 ..  _typoscript-syntax-constant-editor:
 ..  _constant-editor:
@@ -53,8 +53,8 @@ Submodule "Constant Editor"
 ===========================
 
 ..  note::
-    The constant editor is only available in sites that are based on a
-    TypoScript record.
+    The constant editor is only available in sites that are based on
+    TypoScript records.
 
 ..  versionchanged:: 13.3
     With the introduction of the site
@@ -71,7 +71,7 @@ to display a form for editing the constants.
 ..  figure:: /Images/GeneratedScreenshots/TypoScriptModule/ConstantEditor.png
     :alt: Screenshot of the TYPO3 Backend showing the constant editor
 
-It is not recommended to newly introduce constants in the constant editor.
+It is not recommended to introduce new constants in the constant editor.
 The documentation of the constant editors comment format can still be found
 at `Comment Syntax <https://docs.typo3.org/permalink/t3tsref:typoscript-syntax-constant-editor-comments@12.4>`_
 
@@ -82,8 +82,8 @@ Submodule "Edit TypoScript Record"
 ==================================
 
 ..  note::
-    The constant editor is only available in sites that are based on a
-    TypoScript record.
+    The constant editor is only available in sites that are based on
+    TypoScript records.
 
 This can be done in the :guilabel:`Sites > TypoScript` module in
 the submodule :guilabel:`Edit TypoScript Record`.
@@ -92,13 +92,13 @@ the submodule :guilabel:`Edit TypoScript Record`.
     :alt: The submodule "Edit TypoScript Record" in the TYPO3 Backend.
 
 When you click on :guilabel:`Edit the whole TypoScript record` you can edit
-the complete record:
+the record:
 
 ..  figure:: /Images/GeneratedScreenshots/TypoScriptModule/ConstantAndSetupRecord.png
     :alt: The submodule whole TypoScript record in edit mode
 
-As the TypoScript record is just a normal record it can also be seen in and
-edited from the :guilabel:`Content > Records` module.
+As the TypoScript record is just a normal record it can also be seen and
+edited in the :guilabel:`Content > Records` module.
 
 ..  index:: TypoScript; Include as file
 ..  _typoscript-syntax-typoscript-templates-structure-includes:
@@ -107,7 +107,7 @@ Include TypoScript files
 ------------------------
 
 ..  note::
-    Only the import of files ending on '.typoscript' or '.tsconfig' are
+    Only the import of files ending in '.typoscript' or '.tsconfig' is
     supported. Importing legacy files with the legacy endings '.txt' or '.ts'
     **does not work**, even if their names are explicitly used in the import.
 
@@ -124,7 +124,7 @@ used to include TypoScript contained inside files:
 Include TypoScript from extensions
 ----------------------------------
 
-It is also possible to "Include TypoScript sets" from extensions in the
+It is also possible to "Include TypoScript sets" from extensions in a
 TypoScript record.
 
 ..  rst-class:: bignums-xxl
@@ -134,7 +134,7 @@ TypoScript record.
 
 #.  Click :guilabel:`Edit the whole TypoScript record`
 
-#.  Chose the tab :guilabel:`Advanced Options`
+#.  Choose the tab :guilabel:`Advanced Options`
 
 #.  Click the templates to include in :guilabel:`Available Items`.
 
@@ -144,14 +144,16 @@ TypoScript record.
 ..  versionchanged:: 15.0
     :changelog: important-110641
 
-    Before, TYPO3 included a TypoScript set again each time the list contained
-    it. If you relied on a second inclusion to override another TypoScript set,
-    move the override to the :guilabel:`Constants` or :guilabel:`Setup` field
-    of the record.
+    If the field :guilabel:`Include TypoScript sets` contains the same
+    TypoScript set more than once, TYPO3 now includes only the first one.
+    Before v15, a set that was repeated at the end of the field could override the
+    sets above it. If you used this, write the overriding values into the
+    :guilabel:`Constants` or :guilabel:`Setup` field of the record instead.
 
-TYPO3 includes each TypoScript set only once per TypoScript record, at the
+TYPO3 includes each TypoScript set only once in a TypoScript record, at the
 position of its first occurrence. For example, TYPO3 processes the list `A,B,A`
-as `A,B`. Another TypoScript record can include the same TypoScript set again.
+as `A,B`. This only applies to individual records. If the same TypoScript set
+is included in two separate records, the set would be included twice.
 
 ..  tip::
     The section :ref:`Provide frontend TypoScript in a TYPO3 extension <extdev-add-typoscript>` explains how extension
@@ -165,8 +167,8 @@ as `A,B`. Another TypoScript record can include the same TypoScript set again.
 Include other TypoScript records
 --------------------------------
 
-Apart from this, it is also possible to include other TypoScript template
-records (in the field called :guilabel:`Include TypoScript records`).
+It is also possible to include other TypoScript template
+records (in the :guilabel:`Include TypoScript records` field).
 
 ..  figure:: /Images/GeneratedScreenshots/TypoScriptModule/IncludeTypoScriptRecords.png
     :alt: The field "Include TypoScript records" with one included record
@@ -177,7 +179,7 @@ records (in the field called :guilabel:`Include TypoScript records`).
 Submodule "Included TypoScript"
 ===============================
 
-With all those inclusions, it may happen that you lose the overview of the
+With all those inclusions, it is difficult to have an overview of the
 template structure. The submodule :guilabel:`Included TypoScript` provides
 an overview of this structure. It shows all the TypoScript files that apply to
 the currently selected page, taking into account inclusions and inheritance
