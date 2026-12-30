@@ -241,11 +241,17 @@ includeRecordsWithoutDefaultTranslation
 ..  confval:: includeRecordsWithoutDefaultTranslation
     :name: select-includeRecordsWithoutDefaultTranslation
     :type: :ref:`boolean <data-type-boolean>` / :ref:`stdWrap <stdwrap>`
-    :default: 0
+    :default: 1
 
     If content language overlay is activated and the option :typoscript:`languageField` is not disabled,
     :typoscript:`includeRecordsWithoutDefaultTranslation` allows to additionally fetch records,
     which do **not** have a parent in the default language.
+
+    These records are included by default for all languages of a site that use
+    overlays. Set the option to `0` to leave them out:
+
+    ..  literalinclude:: _codesnippets/_includeRecordsWithoutDefaultTranslation.typoscript
+        :caption: EXT:my_sitepackage/Configuration/Sets/Main/setup.typoscript
 
 
 ..  _select-selectfields:

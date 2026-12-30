@@ -1,0 +1,8 @@
+lib.translatedNews = CONTENT
+lib.translatedNews {
+  table = tx_news_domain_model_news
+  select {
+    pidInList = 12
+    includeRecordsWithoutDefaultTranslation = 0
+  }
+}
