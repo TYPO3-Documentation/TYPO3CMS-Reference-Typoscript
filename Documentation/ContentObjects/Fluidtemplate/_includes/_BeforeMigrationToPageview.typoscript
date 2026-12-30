@@ -48,7 +48,7 @@ page {
       pageSubtitle.data = page:subtitle
 
       parentPageTitle = TEXT
-      parentPageTitle.data = levelfield:-1:title
+      parentPageTitle.data = levelfield:-2, title
     }
 
     dataProcessing {
