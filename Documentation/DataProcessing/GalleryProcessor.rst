@@ -197,22 +197,13 @@ Options:
     ..  confval:: as
         :name: GalleryProcessor-as
         :type: :ref:`string <data-type-string>` / :ref:`stdWrap <stdwrap>`
-        :default: "files"
+        :default: "gallery"
 
         The variable name to be used in the Fluid template.
 
-    ..  _galleryprocessor-dataprocessing:
-
-    ..  rubric:: dataProcessing
-
-    ..  confval:: dataProcessing
-        :name: GalleryProcessor-dataProcessing
-        :type: array of :ref:`Data processors <dataprocessing>`
-        :default: []
-
-        Array of data processors to be applied to all fetched records.
-
 ..  _galleryprocessor-example-rows-columns:
+..  _galleryprocessor-dataprocessing:
+..  _confval-galleryprocessor-dataprocessing:
 
 Example: display images in rows and columns
 ===========================================
@@ -225,8 +216,8 @@ As the :php-short:`\TYPO3\CMS\Frontend\DataProcessing\GalleryProcessor` expects
 the data of the files to be present in the the `processedData` array, the
 :php-short:`\TYPO3\CMS\Frontend\DataProcessing\FilesProcessor` always has to be
 called first. Execution depends on the key in the
-:ref:`dataProcessing <galleryprocessor-dataprocessing>` array, not the order in
-which they are put there.
+`dataProcessing <https://docs.typo3.org/permalink/t3tsref:dataprocessing>`_ array,
+not the order in which they are put there.
 
 The content of
 :ref:`filesProcessedDataKey <galleryprocessor-filesprocesseddatakey>` in the
