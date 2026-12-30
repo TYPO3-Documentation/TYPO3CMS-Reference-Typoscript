@@ -69,7 +69,7 @@ view.templateRootPaths
 
 ..  confval:: view.templateRootPaths.[array]
     :name: module-view-templateRootPaths
-    :type: file path with :ref:`stdWrap <stdwrap>`
+    :type: :ref:`file path <data-type-path>` with :ref:`stdWrap <stdwrap>`
 
     ..  note::
         All Core extensions, and in general all extensions
@@ -99,7 +99,7 @@ view.partialRootPaths
 
 ..  confval:: view.partialRootPaths.[array]
     :name: module-view-partialRootPaths
-    :type: file path with :ref:`stdWrap <stdwrap>`
+    :type: :ref:`file path <data-type-path>` with :ref:`stdWrap <stdwrap>`
 
     ..  note::
         All Core extensions, and in general all extensions

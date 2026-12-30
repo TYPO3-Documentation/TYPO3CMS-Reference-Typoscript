@@ -458,7 +458,7 @@ Properties of 'config'
 
     ..  confval:: htmlTag.attributes.[attribute]
         :name: config-htmlTag-attributes
-        :type: :ref:`string <data-type-string>` / `stdWrap <https://docs.typo3.org/permalink/t3tsref:stdwrap>`_
+        :type: :ref:`string <data-type-string>` / :ref:`stdWrap <stdwrap>`
         :Example: setup-config-htmltag-attributes
 
         ..  versionchanged:: 14.0

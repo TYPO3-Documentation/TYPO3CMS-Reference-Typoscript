@@ -177,7 +177,7 @@ stdWrap
 
 ..  confval:: stdWrap
     :name: records-stdWrap
-    :type: :ref:`->stdWrap <stdwrap>`
+    :type: :ref:`stdWrap <stdwrap>`
 
     Executed after :ref:`wrap <cobj-records-properties-wrap>`.
 

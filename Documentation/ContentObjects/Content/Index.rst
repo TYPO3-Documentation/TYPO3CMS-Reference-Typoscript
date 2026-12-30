@@ -40,7 +40,7 @@ if
 
 ..  confval:: if
     :name: content-if
-    :type: :ref:`->if <if>`
+    :type: :ref:`if <if>`
 
     If "if" returns false, the content is not generated.
 
@@ -63,7 +63,7 @@ table
 
 ..  confval:: table
     :name: content-table
-    :type:  *table name* / :ref:`stdWrap <stdwrap>`
+    :type: *table name* / :ref:`stdWrap <stdwrap>`
 
     The table, the content should come from. Any table can be used;
     a check for a table prefix is not done.
@@ -218,7 +218,7 @@ Expanded form:
     :caption: EXT:my_sitepackage/Configuration/Sets/Main/setup.typoscript
 
 
-See also: :ref:`if <if>`, :ref:`select <select>`, :ref:`Wrap <data-type-wrap>`, :ref:`stdWrap <stdwrap>`,
+See also: :ref:`if <if>`, :ref:`select <select>`, :ref:`wrap <data-type-wrap>`, :ref:`stdWrap <stdwrap>`,
 :ref:`Content Objects (cObject) <data-type-cobject>`
 
 

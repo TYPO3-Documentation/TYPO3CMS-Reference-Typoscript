@@ -78,7 +78,7 @@ type
 
 ..  confval:: type
     :name: mod-web-view-type
-    :type: positive integer
+    :type: :ref:`positive integer <data-type-positive-integer>`
 
     Enter the value of the `&type=` parameter passed to the webpage.
 

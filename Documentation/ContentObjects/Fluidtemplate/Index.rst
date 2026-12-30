@@ -304,7 +304,7 @@ stdWrap
 
 ..  confval:: stdWrap
     :name: fluidtemplate-stdwrap
-    :type: :ref:`->stdWrap <stdwrap>`
+    :type: :ref:`stdWrap <stdwrap>`
 
     Provides the usual stdWrap functionality.
 
@@ -352,7 +352,7 @@ templateRootPath
 
 ..  confval:: templateRootPath
     :name: fluidtemplate-templaterootpath
-    :type: file path / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`file path <data-type-path>` / :ref:`stdWrap <stdwrap>`
 
     Sets a specific template path, usually
     :file:`EXT:my_extension/Resources/Private/Templates/` or a folder below that

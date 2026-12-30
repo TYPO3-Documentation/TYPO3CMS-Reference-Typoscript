@@ -81,7 +81,7 @@ if
 
 ..  confval:: if
     :name: case-if
-    :type: :ref:`->if <if>`
+    :type: :ref:`if <if>`
 
     If :ref:`if <if>` returns false, nothing is returned.
 

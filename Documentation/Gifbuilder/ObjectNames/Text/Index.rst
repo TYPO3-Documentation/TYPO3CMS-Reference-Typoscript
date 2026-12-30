@@ -159,7 +159,7 @@ fontSize
 
 ..  confval:: fontSize
     :name: gifbuilder-text-fontSize
-    :type: positive integer / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`positive integer <data-type-positive-integer>` / :ref:`stdWrap <stdwrap>`
     :default: 12
 
     The font size.
@@ -189,7 +189,7 @@ iterations
 
 ..  confval:: iterations
     :name: gifbuilder-text-iterations
-    :type: positive integer / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`positive integer <data-type-positive-integer>` / :ref:`stdWrap <stdwrap>`
     :default: 1
 
     How many times the :ref:`text <gifbuilder-text-text>` should be "printed"
@@ -207,7 +207,7 @@ maxWidth
 
 ..  confval:: maxWidth
     :name: gifbuilder-text-maxWidth
-    :type: positive integer / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`positive integer <data-type-positive-integer>` / :ref:`stdWrap <stdwrap>`
 
     Sets the maximum width in pixels, the :ref:`text <gifbuilder-text-text>`
     must be. Reduces the :ref:`fontSize <gifbuilder-text-fontsize>`, if the
@@ -329,7 +329,7 @@ spacing
 
 ..  confval:: spacing
     :name: gifbuilder-text-spacing
-    :type: positive integer / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`positive integer <data-type-positive-integer>` / :ref:`stdWrap <stdwrap>`
     :default: 0
 
     The pixel distance between letters. This may render ugly!
@@ -486,7 +486,7 @@ wordSpacing
 
 ..  confval:: wordSpacing
     :name: gifbuilder-text-wordSpacing
-    :type: positive integer / :ref:`stdWrap <stdwrap>`
+    :type: :ref:`positive integer <data-type-positive-integer>` / :ref:`stdWrap <stdwrap>`
     :default: :ref:`spacing <gifbuilder-text-spacing>` * 2
 
     The pixel distance between words.
