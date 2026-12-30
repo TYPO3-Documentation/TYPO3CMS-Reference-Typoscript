@@ -501,17 +501,6 @@ Example: Get the remote address
 ..  literalinclude:: _codesnippets/_getindpenv.typoscript
     :caption: EXT:my_sitepackage/Configuration/Sets/Main/setup.typoscript
 
-..  _data-type-gettext-global:
-
-global
-------
-
-..  confval:: global
-    :name: data-global
-    :Syntax: global : [variable]
-
-    Deprecated. Use :ref:`GP <data-type-gettext-gp>` or :ref:`getenv <data-type-gettext-getenv>`.
-
 ..  _data-type-gettext-gp:
 
 GP
