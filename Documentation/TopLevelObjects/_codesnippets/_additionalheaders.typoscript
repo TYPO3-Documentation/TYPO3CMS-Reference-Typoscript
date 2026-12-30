@@ -1,0 +1,10 @@
+config.additionalHeaders {
+  10 {
+    header = X-Robots-Tag: noindex
+
+    # Keep existing headers with the same name
+    replace = 0
+  }
+  # Replace the Cache-Control header that TYPO3 sends
+  20.header = Cache-Control: private
+}
