@@ -151,8 +151,8 @@ Options:
         :Example: 1
 
         Should there be a border around the images? Defaults to the value of the
-        fields `imageborder` (:guilabel:`Number of Columns`) if used with content
-        elements.
+        field `imageborder` (:guilabel:`Border around each element`) if used
+        with content elements.
 
     ..  _galleryprocessor-borderwidth:
 
