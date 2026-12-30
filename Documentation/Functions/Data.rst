@@ -468,7 +468,6 @@ getIndpEnv
     ===================== ============================================================================= =================
     Name                  Definition                                                                    Example or result
     ===================== ============================================================================= =================
-    \_ARRAY               Return an array with all available key-value pairs for debugging purposes
     HTTP_ACCEPT_LANGUAGE  language(s) accepted by client
     HTTP_HOST             [host][:[port]]                                                               :samp:`example.org:8080`
     HTTP_REFERER          [scheme]://[host][:[port]][path]                                              :samp:`https://example.org:8080/typo3/32/temp/phpcheck/index.php/arg1/arg2/arg3/?arg1,arg2,arg3&p1=parameter1&p2[key]=value`
