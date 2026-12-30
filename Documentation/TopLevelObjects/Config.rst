@@ -23,6 +23,7 @@ can be set like this:
     :depth: 1
 
 ..  _setup-config-xmlprologue:
+..  _confval-config-typolinklinkaccessrestrictedpages-xmlprologue:
 ..  _setup-config-typolinklinkaccessrestrictedpages-atagparams:
 ..  _setup-config-typolinklinkaccessrestrictedpages-addparams:
 ..  _setup-config-sendcacheheaders:
@@ -436,8 +437,8 @@ Properties of 'config'
         :type: :ref:`string <data-type-string>`
 
         If set, then a document type declaration (and an XML prologue) will be
-        generated. The value can either be a complete doctype or one of the
-        following keywords:
+        generated. If the value is not one of the following keywords, the HTML5
+        doctype is rendered:
 
         `xhtml_trans`
             for the XHTML 1.0 Transitional doctype.
@@ -1100,31 +1101,36 @@ Properties of 'config'
 
         See :ref:`Define custom styling for access restricted page links <setup-config-typolinklinkaccessrestrictedpages>` above.
 
-    ..  rubric:: typolinkLinkAccessRestrictedPages_xmlprologue
+    ..  rubric:: xmlprologue
 
-    ..  confval:: typolinkLinkAccessRestrictedPages_xmlprologue
-        :name: config-typolinkLinkAccessRestrictedPages-xmlprologue
+    ..  confval:: xmlprologue
+        :name: config-xmlprologue
         :type: :ref:`string <data-type-string>`
 
-        If empty (not set) then the default XML 1.0 prologue is set, when the
-        doctype is set to a known keyword (e.g. :typoscript:`xhtml_11`):
+        If empty (not set), the XML prologue depends on the
+        `doctype <https://docs.typo3.org/permalink/t3tsref:confval-config-doctype>`_:
+
+        *   XML 1.1 for `xhtml_11` and `xhtml+rdfa_10`
+        *   XML 1.0 for the other XHTML doctypes
+        *   No prologue for `html5` and `none`
+
+        This is the XML 1.0 prologue:
 
         ..  code-block:: none
             :caption: Output
 
-            <?xml version="1.0" encoding="utf-8">
+            <?xml version="1.0" encoding="utf-8"?>
 
-        If set to one of the following keywords then a standard prologue will
-        be set:
+        The value can also be one of these keywords:
 
-        `xml_10:`
-            XML 1.0 prologue (see above)
-        `xml_11:`
-            XML 1.1 prologue
-        `none:`
-            The default XML prologue is *not* set.
+        `xml_10`, `xml_11`
+            The same as an empty value. The XML version depends on the doctype,
+            not on the keyword.
+        `none`
+            The XML prologue is *not* set.
 
-        Any other string is used as the XML prologue itself.
+        Any other string is used as the XML prologue itself. To use a fixed
+        XML version, set the complete prologue as a string.
 
 ..  _setup-config-absrefprefix-examples:
 
