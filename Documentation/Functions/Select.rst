@@ -50,13 +50,16 @@ uidInList
     For example when the select function works on the table `tt_content`, then
     this will be uids of `tt_content` records.
 
-    **Note:** :typoscript:`this` is a *special keyword* and replaced with the id of the
-    *current record*.
+    **Special keyword:** :typoscript:`this`
+        Is replaced with the id of the page that is set in the field
+        `content_from_pid` of the current page. If this field is empty, it is
+        replaced with the id of the current page. As this is the id of a page,
+        the keyword is only useful for the table `pages`.
 
     ..  attention::
         :ref:`pidInList <select-pidinlist>` defaults to :typoscript:`this`.
         Therefore by default only records
-        from the current page are available for :typoscript:`uidInList`. If records
+        from that page are available for :typoscript:`uidInList`. If records
         should be fetched globally, :typoscript:`pidInList = 0` should also be set.
 
     ..  rubric:: Example
