@@ -205,12 +205,12 @@ Properties
 
     ..  confval:: dataProcessing.[key]
         :name: pageview-dataProcessing
-        :type: :ref:`path <data-type-path>` with :ref:`stdWrap <stdwrap>`
+        :type: :ref:`Data processor <dataprocessing>`
         :Example: :ref:`Example: Display a main menu and a breadcrumb on the page <cobj-pageview-dataprocessing-example>`
 
-        Add one or multiple :ref:`data processors <dataprocessing>`. The
-        sub-property :typoscript:`options` can be used to pass parameters to the
-        processor class.
+        Add one or multiple :ref:`data processors <dataprocessing>`. Set the
+        options of a data processor directly below its key, for example
+        :typoscript:`dataProcessing.10.as = mainMenu`.
 
         It is recommended to use the  :ref:`PageContentFetchingProcessor <pagecontentfetchingprocessor>`
         to fetch the content elements from the page, respecting the
