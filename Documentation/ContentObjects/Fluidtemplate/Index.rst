@@ -103,12 +103,12 @@ dataProcessing
 
 ..  confval:: dataProcessing
     :name: fluidtemplate-dataProcessing
-    :type: array of class references by full namespace
+    :type: array of :ref:`Data processors <dataprocessing>`
 
     Add one or more processors to manipulate the :php:`$data` variable of
-    the currently rendered content object, such as tt_content or page. Use the
-    sub-property :typoscript:`options` to pass parameters to the
-    processor class.
+    the currently rendered content object, such as tt_content or page. Set the
+    options of a data processor directly below its key, for example
+    :typoscript:`dataProcessing.10.as = mainMenu`.
 
     ..  note::
 
