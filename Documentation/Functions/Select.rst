@@ -78,7 +78,11 @@ pidInList
     from recyclers. Exception: The hidden pages will be listed in *preview mode*.
 
     **Special keyword:** :typoscript:`this`
-        Is replaced with the id of the current page.
+        Is replaced with the id of the page that is set in the page property
+        :guilabel:`Show content from this page instead` (`content_from_pid`).
+        If this property is empty, or if
+        `recursive <https://docs.typo3.org/permalink/t3tsref:select-recursive@13.4>`_
+        is set, it is replaced with the id of the current page.
 
     **Special keyword:** :typoscript:`root`
         Allows to select records from the root-page level (records with pid=0,
