@@ -58,9 +58,12 @@ blur
 ..  confval:: blur
     :name: gifbuilder-effect-blur
     :type: :ref:`integer <data-type-integer>` (1-99)
-    :default: 0
+    :default: 1
 
     Blurs the edges inside the image.
+
+    TYPO3 raises a value below `1` to `1`, so `blur=0` still blurs the image
+    slightly. Remove the effect to turn it off.
 
     **Example:**
 
@@ -79,10 +82,13 @@ charcoal
 ..  confval:: charcoal
     :name: gifbuilder-effect-charcoal
     :type: :ref:`integer <data-type-integer>` (1-5)
-    :default: 0
+    :default: 1
 
     Makes the image look as if it has been drawn with charcoal and defines
     the intensity of that effect.
+
+    TYPO3 raises a value below `1` to `1`, so `charcoal=0` still changes the
+    image. Remove the effect to turn it off.
 
     **Example:**
 
@@ -199,9 +205,13 @@ gamma
 ..  confval:: gamma
     :name: gifbuilder-effect-gamma
     :type: double (0.1 - 10.0)
-    :default: 1.0
+    :default: 0.1
 
     Sets the `gamma <https://en.wikipedia.org/wiki/Gamma_correction>`__ value.
+
+    A value below `1.0` makes the image darker, and a value above `1.0` makes
+    it brighter. `1.0` does not change the image. Always set a value: without
+    one, TYPO3 uses `0.1`, and the image becomes very dark.
 
     **Example:**
 
@@ -376,11 +386,13 @@ wave
 ..  confval:: wave
     :name: gifbuilder-effect-wave
     :type: integer,integer (0-99, 1-99)
-    :default: 0,0
+    :default: 0,30
 
     Provide values for the amplitude and the length of a wave, separated by
     comma. All horizontal edges in the image will then be transformed by a wave
     with the given amplitude and length.
+
+    With the amplitude `0`, the image does not change.
 
     **Example:**
 
