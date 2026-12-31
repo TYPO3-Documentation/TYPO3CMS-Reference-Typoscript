@@ -1,0 +1,5 @@
+config.recordLinks.content.typolink {
+  parameter.field = pid
+  section.field = uid
+  section.wrap = c|
+}
