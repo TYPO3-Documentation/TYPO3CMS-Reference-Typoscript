@@ -12,8 +12,9 @@ Data processors
 
 The property adds one or multiple processors to manipulate the :php:`$data`
 variable of the currently rendered content object, like tt_content or page.
-The sub-property :typoscript:`dataProcessing.options` can be used to pass
-parameters to the processor class.
+Each data processor is set by its identifier, for example `menu`, or by its
+full class name. Set its options directly below its key, for example
+:typoscript:`dataProcessing.10.as = mainMenu`.
 
 There are several data processors available to allow flexible processing,
 for example for comma-separated values, related files or related records.
