@@ -242,7 +242,7 @@ Properties
 
     ..  confval:: config
         :name: page-config
-        :type: :ref:`->CONFIG <config>`
+        :type: :ref:`config <config>`
 
         :Examples:
                *   :ref:`A page type used for ajax requests <page-examples-ajax>`
@@ -438,7 +438,9 @@ Properties
             Allows to define conditions, which must
             evaluate to TRUE for the file to be included. If they do not evaluate
             to TRUE, the file will not be included. Extensive usage might cause
-            huge numbers of temporary files to be created. See ->if for details.
+            huge numbers of temporary files to be created. See
+            `the function "if" <https://docs.typo3.org/permalink/t3tsref:if>`_
+            for details.
         `integrity`
             ..  versionadded:: 14.2
                 :changelog: feature-109187-1774695399
@@ -513,7 +515,9 @@ Properties
             Allows to define conditions, which must evaluate to TRUE for
             the file to be included. If they do not evaluate to TRUE, the file will
             not be included. Extensive usage might cause huge numbers of temporary
-            files to be created. See ->if for details.
+            files to be created. See
+            `the function "if" <https://docs.typo3.org/permalink/t3tsref:if>`_
+            for details.
 
         `type`
             Setting the MIME type of the script. Default: The attribute is

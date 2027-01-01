@@ -189,7 +189,7 @@ Properties for getting data
         :name: stdwrap-current
         :type: :ref:`boolean <data-type-boolean>` / :ref:`stdWrap <stdwrap>`
 
-        Sets the content to the "current" value (see :ref:`->split <split>`)
+        Sets the content to the "current" value (see :ref:`split <split>`)
 
     ..  _stdwrap-cobject:
 
@@ -207,7 +207,7 @@ Properties for getting data
 
     ..  confval:: numRows
         :name: stdwrap-numRows
-        :type: :ref:`->numRows <numrows>` / :ref:`stdWrap <stdwrap>`
+        :type: :ref:`numRows <numrows>` / :ref:`stdWrap <stdwrap>`
 
         Returns the number of rows resulting from a supplied :sql:`SELECT` query.
 
