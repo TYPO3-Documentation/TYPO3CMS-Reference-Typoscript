@@ -4,9 +4,11 @@
 //         the results as string 'totalResult'
 
 // STEP 5: Apply wrap to the 'totalResult'
-1.wrap = |                     # default!
+// default!
+1.wrap = |
 
 // STEP 6: Apply stdWrap to the 'totalResult'
-1.stdWrap =                    # default! #stdWrap
+// default! #stdWrap
+1.stdWrap =
 
 // STEP 6: Return 'totalResult'

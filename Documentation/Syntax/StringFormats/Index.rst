@@ -43,9 +43,14 @@ boolean
     ..  code-block:: typoscript
         :caption: EXT:my_sitepackage/Configuration/Sets/Main/setup.typoscript
 
-        dummy.enable = 0   # false, preferred notation
-        dummy.enable = 1   # true,  preferred notation
-        dummy.enable =     # false, because the value is empty
+        # false, preferred notation
+        dummy.enable = 0
+
+        # true, preferred notation
+        dummy.enable = 1
+
+        # false, because the value is empty
+        dummy.enable =
 
 ..  index:: Simple data types; date-conf
 ..  _data-type-date-conf:

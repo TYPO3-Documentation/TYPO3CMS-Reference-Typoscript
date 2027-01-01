@@ -6,8 +6,10 @@ TCEMAIN.preview {
       uid = tx_myextension_pi1[showUid]
     }
     additionalGetParameters {
-      tx_myextension_pi1.controller = MyController # results in tx_myextension_pi1[controller]
-      tx_myextension_pi1.action = show # results in tx_myextension_pi1[action]
+      # results in tx_myextension_pi1[controller]
+      tx_myextension_pi1.controller = MyController
+      # results in tx_myextension_pi1[action]
+      tx_myextension_pi1.action = show
     }
   }
 }
