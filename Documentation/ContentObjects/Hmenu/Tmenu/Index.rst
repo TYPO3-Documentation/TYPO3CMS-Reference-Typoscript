@@ -431,12 +431,15 @@ Properties
         You're free to manipulate or add to this array as you like.
         Remember to return the array again!
 
-        **Note:**
+        The second argument of the function, usually named :php:`$conf`,
+        contains the properties of :typoscript:`itemArrayProcFunc`. TYPO3
+        always sets its key `parentObj` to the menu object that calls the
+        function, an instance of
+        :php-short:`\TYPO3\CMS\Frontend\ContentObject\Menu\AbstractMenuContentObject`.
 
-        .parentObj property is **hardcoded** to be a reference to the calling
-        typo3/sysext/frontend/Classes/ContentObject/Menu/ object. Here you'll
-        find e.g. ->id to be the uid of the menu item generating a submenu and
-        such.
+        In a submenu, :php:`$conf['parentObj']->getParentMenuItem()` returns
+        the menu item that the submenu belongs to, for example to read its
+        `uid`. On the first level of the menu, the method returns :php:`null`.
 
         **Presetting element state**
 
