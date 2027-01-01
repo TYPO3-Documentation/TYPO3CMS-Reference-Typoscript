@@ -1062,7 +1062,21 @@ siteLanguage()
     :typoscript:`siteLanguage("hreflang")`
         Returns the language information for the hreflang tag as a string.
 
+    :typoscript:`siteLanguage("languageMode")`
+        ..  versionadded:: 15.0
+            :changelog: feature-111386-1794243726
+
+        Returns the language mode as the PHP enum
+        :php:`\TYPO3\CMS\Core\Site\LanguageMode`. Compare its `value`, which
+        is `overlays` or `free`. A comparison without `.value` never matches.
+
     :typoscript:`siteLanguage("fallbackType")`
+        ..  deprecated:: 15.0
+            :changelog: deprecation-111386-1794243726
+
+            Use :typoscript:`siteLanguage("languageMode")` and
+            :typoscript:`siteLanguage("fallbackLanguageIds")` instead.
+
         Returns the language fallback mode as a string, one of `fallback`,
         `strict` or `free`.
 
