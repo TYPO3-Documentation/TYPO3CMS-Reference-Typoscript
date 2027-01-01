@@ -63,9 +63,11 @@ clearCache_disable
     :type: :ref:`boolean <data-type-boolean>`
 
     If set, then the automatic clearing of page cache when records are edited etc. is disabled.
-    This also disables the significance of the two options
-    :ref:`clearCache_pageSiblingChildren <pagetcemain-clearcache-pagesiblingchildren>`
-    and :ref:`clearCache_pageGrandParent <pagetcemain-clearcache-pagegrandparent>`
+    The following options then have no effect:
+
+    *   :ref:`clearCache_pageGrandParent <pagetcemain-clearcache-pagegrandparent>`
+    *   `clearCache_pageSiblings <https://docs.typo3.org/permalink/t3tsref:pagetcemain-clearcache-pagesiblings>`_
+    *   :ref:`clearCache_pageSiblingChildren <pagetcemain-clearcache-pagesiblingchildren>`
 
 ..  index:: Clear cache; On saving child page
 ..  _pagetcemain-clearcache-pagegrandparent:
@@ -78,6 +80,43 @@ clearCache_pageGrandParent
     :type: :ref:`boolean <data-type-boolean>`
 
     If set, then the grand parent of a page being edited will have the page cache cleared.
+
+..  index:: Clear cache; Sibling pages
+..  _pagetcemain-clearcache-pagesiblings:
+
+clearCache_pageSiblings
+-----------------------
+
+..  versionadded:: 15.0
+    :changelog: feature-99843-1795040341
+
+..  confval:: clearCache_pageSiblings
+    :name: tcemain-clearCache_pageSiblings
+    :type: :ref:`boolean <data-type-boolean>`
+    :default: 1
+    :added: 15.0 feature-99843-1795040341
+
+    When a page is changed, TYPO3 clears the page cache of the page, its
+    translations, its parent page, and its siblings. Siblings are all pages on
+    the same level.
+
+    If set to `0`, the page cache of the siblings is kept. Use this in page trees
+    with many pages on one level. Saving a page is then faster, and the other
+    pages stay in the cache.
+
+    Do not use this option if your pages show data of their siblings, for example
+    the titles in a menu. These pages can then show old data until their cache is
+    cleared.
+
+..  _pagetcemain-clearcache-pagesiblings-example:
+
+Example: Keep the page cache of sibling pages
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+..  code-block:: typoscript
+    :caption: EXT:my_sitepackage/Configuration/page.tsconfig
+
+    TCEMAIN.clearCache_pageSiblings = 0
 
 ..  index:: Clear cache; On saving sibling page
 ..  _pagetcemain-clearcache-pagesiblingchildren:
@@ -92,6 +131,14 @@ clearCache_pageSiblingChildren
     If set, then children of all siblings of a page being edited will have the page cache cleared.
 
     Default is that when a page record is edited, the cache for itself, the parent, and siblings (same level) is cleared.
+
+    ..  versionchanged:: 15.0
+        :changelog: feature-99843-1795040341
+
+        If
+        `clearCache_pageSiblings <https://docs.typo3.org/permalink/t3tsref:pagetcemain-clearcache-pagesiblings>`_
+        is set to `0`, this option only clears the page cache of the subpages of
+        the page being edited.
 
 ..  index:: Copy record; Disable hide
 ..  _pagetcemaintables-disablehideatcopy:
