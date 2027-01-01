@@ -729,8 +729,13 @@ Properties for parsing data
         Similar to property `date`, but uses a different format. See the PHP manual
         (`strftime <https://www.php.net/strftime>`_) for format codes.
 
-        This formatting is useful if the locale is set in the
-        :ref:`CONFIG <config>` object.
+        The names of days and months, and date formats such as `%x`, depend on the
+        `locale of the current site language <https://docs.typo3.org/permalink/t3coreapi:sitehandling-addinglanguages-locale>`_.
+
+        ..  versionchanged:: 15.0
+            :changelog: deprecation-110967-1791466022
+
+            Before, this only worked if the locale was installed on the server.
 
         Properties:
 
@@ -918,6 +923,15 @@ Properties for parsing data
         `Wikipedia "Kibibyte" <https://en.wikipedia.org/wiki/Kibibyte>`__.
         IEC naming with base 1024 is the default. Use subproperties for
         customisation.
+
+        The decimal separator depends on the
+        `locale of the current site language <https://docs.typo3.org/permalink/t3coreapi:sitehandling-addinglanguages-locale>`_.
+        For example, the result is `1.53 Ki` in English and `1,53 Ki` in German.
+
+        ..  versionchanged:: 15.0
+            :changelog: deprecation-110967-1791466022
+
+            Before, this only worked if the locale was installed on the server.
 
         .labels = iec
             This is the default. IEC labels and base 1024 are used.
