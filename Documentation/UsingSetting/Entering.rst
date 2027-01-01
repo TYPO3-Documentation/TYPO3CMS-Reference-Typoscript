@@ -204,12 +204,32 @@ Submodule "Active TypoScript"
 You can use the submodule :guilabel:`Active TypoScript` to debug the
 configuration array build after all TypoScript configurations are parsed and
 combined. TypoScript Constants and Setup are listed separately here and
-Constant usage is shown. However there is no information what location the
-setting came from. Use the
-:ref:`Submodule "Included TypoScript" <typoscript-syntax-typoscript-templates-structure-analyzer>` to analyze where
-TypoScript was set and this module to look at the result.
+Constant usage is shown.
 
 ..  figure:: /Images/GeneratedScreenshots/TypoScriptModule/ActiveTypoScript.png
     :alt: Screenshot of the Active TypoScript submodule in the TYPO3 Backend
 
     Debug the parsed and combined TypoScript
+
+..  _submodule-active-typoscript-sources:
+
+Find out where a property is defined
+------------------------------------
+
+..  versionadded:: 15.0
+    :changelog: feature-111712-1796979067
+
+    Before, the submodule did not show where a value came from.
+
+The submodule lists each place that defines a constant or a setup property, with
+the name of the include and the line number:
+
+*   Hover over the property in the tree to see the list as a tooltip.
+*   Click the property to see the list under :guilabel:`Defined in`.
+
+The list is in the order in which TYPO3 evaluates the TypoScript. The last entry
+sets the final value. If the operator :typoscript:`>` clears the property, the
+list starts again after that line.
+
+To see the order of all includes, use the submodule
+`Included TypoScript <https://docs.typo3.org/permalink/t3tsref:typoscript-syntax-typoscript-templates-structure-analyzer>`_.

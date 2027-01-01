@@ -21,6 +21,8 @@ Analyzing defined constants
 
 The backend submodule :guilabel:`Sites > TypoScript > Active TypoScript`
 provides a tree view to all defined TypoScript Constants on the currently active page.
+It also shows
+`where a constant is defined <https://docs.typo3.org/permalink/t3tsref:submodule-active-typoscript-sources>`_.
 
 ..  figure:: /Images/GeneratedScreenshots/TypoScriptModule/ConstantsDisplayActiveTypoScript.png
     :alt: A Screenshot showing the "Constants" section of the "Active TypoScript" submodule.
