@@ -273,7 +273,7 @@ parameter
         ..  code-block:: html
             :caption: Example output
 
-            <a href="?id=51" target="_blank" class="specialLink" title="Very important information">
+            <a href="/my-page" target="_blank" class="specialLink" title="Very important information">
 
     #.  An external link with a class attribute. Note the dash (-) that
         replaces the second value (the target). This makes it possible to

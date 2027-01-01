@@ -122,10 +122,10 @@ Example:
 See :ref:`An example page type used for JSON data <page-examples-json>`
 about an example for the latter page.
 
-In the frontend, the original URLs that are generated will include the type and
-an id parameter (for the page id), example (for json and page id 22):
+In the frontend, the URL of the page includes the type as a parameter, for
+example for JSON:
 
-:samp:`/index.php?id=22&type=1`
+`https://example.org/my-page?type=1`
 
 
 ..  _page-guidelines:

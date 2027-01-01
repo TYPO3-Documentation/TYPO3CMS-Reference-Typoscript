@@ -173,9 +173,8 @@ Options
         have the "Hide page if no translation for current language exists"
         flag set, then the menu item will link to a non accessible page that
         will yield an error page to the user. Setting this option will prevent
-        that situation by adding "&L=0" for such pages, meaning that
-        they will switch to the default language rather than keeping the
-        current language.
+        that situation: the menu item then links to the page in the default
+        language rather than in the current language.
 
         The check is only carried out if a translation is requested, not for the
         standard language.

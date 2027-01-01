@@ -683,8 +683,12 @@ Properties of 'config'
 
         ..  note::
 
-            Do **not** include the `type` and `L` parameters in the linkVars
-            list as this will result in unexpected behavior.
+            Do **not** include the `type` parameter in the linkVars list, as
+            this will result in unexpected behavior.
+
+            Do **not** include the `L` parameter either. If the URL of the
+            current page has this parameter, TYPO3 creates the links for the
+            language given as `L`, not for the language of the current page.
 
     ..  rubric:: message_preview
 
