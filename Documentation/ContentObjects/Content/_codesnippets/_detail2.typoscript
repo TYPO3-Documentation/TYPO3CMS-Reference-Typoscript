@@ -1,6 +1,7 @@
 // STEP 2: define parameters
 
-1.table = tt_content           # default='' #stdWrap
+# default='' #stdWrap
+1.table = tt_content
 
 1.select {
   pidInList = this
