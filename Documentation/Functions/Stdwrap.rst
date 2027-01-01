@@ -722,8 +722,9 @@ Properties for parsing data
         Similar to property `date`, but uses a different format. See the PHP manual
         (`strftime <https://www.php.net/strftime>`_) for format codes.
 
-        This formatting is useful if the locale is set in the
-        :ref:`CONFIG <config>` object.
+        The names of days and months, and date formats such as `%x`, depend on the
+        `locale of the current site language <https://docs.typo3.org/permalink/t3coreapi:sitehandling-addinglanguages-locale>`_.
+        This locale must be installed on the server.
 
         Properties:
 
