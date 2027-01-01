@@ -581,12 +581,20 @@ userFunc
             attribute :php:`#[AsAllowedCallable]`
             (:php:`TYPO3\CMS\Core\Attribute\AsAllowedCallable`).
 
+    ..  versionchanged:: 15.0
+        :changelog: deprecation-111928-1797514171
+
+        Before, :php:`LinkResult` and :php:`LinkResultInterface` were in the
+        namespace :php:`\TYPO3\CMS\Frontend\Typolink`. The old class names are
+        deprecated and will be removed in TYPO3 v16.0. Use the namespace
+        :php:`\TYPO3\CMS\Core\LinkHandling` instead.
+
     All of the :typoscript:`typolink` TypoScript configuration will be parsed
     and evaluated by the TYPO3 Core's :php:`LinkFactory->create()` method, and
     then passed on to the defined :typoscript:`userFunc` for further
     manipulation. The :typoscript:`userFunc` needs to return an object
     implementing the
-    :php-short:`\TYPO3\CMS\Frontend\Typolink\LinkResultInterface`. The currently
+    :php-short:`\TYPO3\CMS\Core\LinkHandling\LinkResultInterface`. The currently
     calculated typolink is passed as an argument to the `userFunc` as an object
     of the same type. This allows to return either an enriched link, or a
     completely new one.
@@ -595,7 +603,7 @@ userFunc
 
     First, the :typoscript:`typolink` will be created as configured by the
     specified TypoScript. This will result in an object of Type
-    :php-short:`\TYPO3\CMS\Frontend\Typolink\LinkResultInterface`. This
+    :php-short:`\TYPO3\CMS\Core\LinkHandling\LinkResultInterface`. This
     immutable object receives all of the TypoScript :typoscript:`typolink`
     configuration as properties, and makes them available via corresponding
     getters. Then your custom :typoscript:`userFunc` is executed and receives
@@ -604,7 +612,7 @@ userFunc
 
     `$content`
         This contains the object implementing
-        :php-short:`\TYPO3\CMS\Frontend\Typolink\LinkResultInterface`. Inside
+        :php-short:`\TYPO3\CMS\Core\LinkHandling\LinkResultInterface`. Inside
         your :php:`userFunc()` you can call for example:
 
         *   :php:`$content->getUrl()` to get the URL of a link,
@@ -617,10 +625,10 @@ userFunc
             for links to external pages.
 
         See the PHP definition of
-        :php-short:`\TYPO3\CMS\Frontend\Typolink\LinkResultInterface` for the
+        :php-short:`\TYPO3\CMS\Core\LinkHandling\LinkResultInterface` for the
         full list of getters.
 
-        Since :php-short:`\TYPO3\CMS\Frontend\Typolink\LinkResultInterface` is
+        Since :php-short:`\TYPO3\CMS\Core\LinkHandling\LinkResultInterface` is
         an immutable object, you must use the methods :php:`withLinkText()`
         and/or :php:`withAttributes()` to create a new object variant, which at
         the end of your `userFunc` must be returned (see below for examples). In
