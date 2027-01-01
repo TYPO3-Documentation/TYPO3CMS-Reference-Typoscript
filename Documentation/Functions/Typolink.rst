@@ -531,6 +531,17 @@ section
     This is used create a link, which jumps from one page directly the
     section on another page.
 
+    The anchor of a content element is the letter `c` followed by its UID, for
+    example `c123`. To link to a content element independently of its page,
+    `link it as a record <https://docs.typo3.org/permalink/t3tsref:typolink-handler-record>`_.
+
+    ..  deprecated:: 15.0
+        :changelog: deprecation-111379-1794219680
+
+        For a numeric value, TYPO3 adds the prefix `c`: `123` is rendered as
+        `#c123`. This logs a deprecation. In TYPO3 v16.0, `123` will be
+        rendered as `#123`. Set `c123` instead.
+
 
 ..  _typolink-atagparams:
 
@@ -771,9 +782,18 @@ page.fragment
 ..  confval:: page.fragment
     :name: typolink-handler-page-fragment
     :type: :ref:`string <data-type-string>`
-    :Example: `t3://page?uid=13&type=3#123`
+    :Example: `t3://page?uid=13&type=3#c123`
 
     The anchor or section to jump to. Must be prefixed with `#`.
+
+    ..  versionchanged:: 15.0
+        :changelog: breaking-111379-1794219680
+
+        Before, a numeric fragment such as `#123` was a link to the content
+        element with this UID. The upgrade wizard "Migrate links to content
+        elements to record links" migrates such links. TYPO3 still renders
+        `#123` as `#c123`, but this is deprecated and will be removed in
+        TYPO3 v16.0.
 
 
 ..  index:: Link handler; file
@@ -927,7 +947,7 @@ record
     :name: typolink-handler-record
     :type: :ref:`string <data-type-string>` of parameters
     :Implementation: :t3src:`core/Classes/LinkHandling/RecordLinkHandler.php`
-    :Example: `t3://record?identifier=my_content&uid=123`
+    :Example: `t3://record?identifier=content&uid=123`
 
     Can be used to link to a record of a certain table. See also the
     :ref:`Record link tutorial in TYPO3 Explained
@@ -952,6 +972,8 @@ record.identifier
     the frontend rendering: :ref:`Properties of 'config' <setup-config-recordlinks>` and the :ref:`TSconfig
     backend link handler configuration <pagetcemaintables-linkhandler>`
 
+    TYPO3 defines the identifier `content` for links to content elements.
+
 ..  _typolink-handler-record-uid:
 
 record.uid
@@ -962,6 +984,30 @@ record.uid
     :type: :ref:`integer <data-type-integer>`
 
     The UID of the referenced record to be linked.
+
+..  _typolink-handler-record-pageuid:
+
+record.pageUid
+~~~~~~~~~~~~~~
+
+..  confval:: record.pageUid
+    :name: typolink-handler-record-pageUid
+    :type: :ref:`integer <data-type-integer>`
+    :Example: `t3://record?identifier=content&uid=123&pageUid=20`
+
+    ..  versionadded:: 15.0
+        :changelog: breaking-111379-1794219680
+
+        Before, a parameter with this name was added to the URL.
+
+    The UID of the page that displays the record. Use it, for example, for a
+    content element that another page displays with the content element
+    "Insert Records". This parameter is optional and takes precedence over the
+    page set in
+    `config.recordLinks <https://docs.typo3.org/permalink/t3tsref:confval-config-recordlinks>`_.
+
+    The link browser cannot set this parameter. Add it to the link by hand.
+    The link browser keeps it when the link is edited.
 
 
 ..  index:: Link handler; url

@@ -282,6 +282,21 @@ linkHandler
     -   url (for external URL links)
     -   telephone (for telephone number css classes)
     -   email (for email css classes)
+    -   content (for links to content elements)
+
+    ..  versionchanged:: 15.0
+        :changelog: breaking-111379-1794219680
+
+        Before, TYPO3 did not define the link handler `content`. If your own
+        link handler with this identifier links to another table, rename it
+        and migrate its links before you run the upgrade wizard "Migrate links
+        to content elements to record links".
+
+    Do not remove the link handler `content` to hide content elements in the
+    link browser, because TYPO3 also needs it to render the links. Use the
+    option
+    `allowedTypes <https://docs.typo3.org/permalink/t3tca:columns-link-properties-allowedtypes>`_
+    of the link field or the RTE configuration instead.
 
     You add additional link handlers for custom purposes:
 
@@ -307,6 +322,26 @@ linkHandler
     :typoscript:`displayBefore` / :typoscript:`displayAfter`
         Define the order of how the various tabs are displayed in the
         link browser.
+
+    :typoscript:`displayIn`
+        ..  versionadded:: 15.0
+            :changelog: feature-111379-1794219681
+
+        Set this to `page` to list the records in the :guilabel:`Page` tab of
+        the link browser instead of in a tab of their own. The tab lists the
+        records that are stored on the selected page. TYPO3 uses this for the
+        link handler `content`.
+
+        This works for the handler
+        :php:`TYPO3\CMS\Backend\LinkHandler\RecordLinkHandler` with a
+        :typoscript:`configuration.table`. The options
+        :typoscript:`configuration.storagePid` and
+        :typoscript:`configuration.pageTreeMountPoints` have no effect then.
+        If the :guilabel:`Page` tab is not allowed, the records are listed in
+        a tab of their own.
+
+        ..  literalinclude:: _codesnippets/_linkHandlerDisplayIn.tsconfig
+            :caption: EXT:my_extension/Configuration/page.tsconfig
 
 ..  _pagetcemaintables-linkhandler-example:
 

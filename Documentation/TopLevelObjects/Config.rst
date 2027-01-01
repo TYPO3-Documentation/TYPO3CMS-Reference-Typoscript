@@ -881,8 +881,29 @@ Properties of 'config'
         :name: config-recordLinks
         :type: array of link configurations
 
+        Defines how links to records are rendered. The key is the identifier
+        of the link, for example `my_content` in
+        `t3://record?identifier=my_content&uid=123`. The same identifier must
+        exist in the page TSconfig
+        `TCEMAIN.linkHandler <https://docs.typo3.org/permalink/t3tsref:pagetcemaintables-linkhandler>`_.
+
         ..  literalinclude:: _codesnippets/_properties.typoscript
             :caption: Frontend TypoScript definition for identifier `my_content`
+
+        TYPO3 defines the identifier `content` for links to content elements.
+        Such a link leads to the page on which the content element is stored:
+
+        ..  literalinclude:: _codesnippets/_recordLinksContent.typoscript
+            :caption: Frontend TypoScript setup added by EXT:frontend
+
+        ..  versionchanged:: 15.0
+            :changelog: breaking-111379-1794219680
+
+            Before, TYPO3 did not define the identifier `content`. If you
+            already use it, your configuration is merged with the one from
+            TYPO3. Remove the properties that you do not want, for example
+            with :typoscript:`section >` and
+            :typoscript:`parameter.field >`.
 
     ..  rubric:: removeDefaultCss
 
