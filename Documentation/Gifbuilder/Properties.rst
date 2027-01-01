@@ -16,7 +16,7 @@ Properties
 
 ..  confval:: 1,2,3,4...
     :name: gifbuilder-properties-array
-    :type: :ref:`Gifbuilder Object <gifbuilder-object-names>` + .if (:ref:`->if <if>`)
+    :type: :ref:`Gifbuilder Object <gifbuilder-object-names>` + .if (:ref:`if <if>`)
 
     :typoscript:`.if` is a property of all GIFBUILDER objects. If the property
     is present and **not** set, the object is **not** rendered! This

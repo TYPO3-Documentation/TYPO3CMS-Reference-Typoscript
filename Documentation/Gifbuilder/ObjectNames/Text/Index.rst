@@ -126,7 +126,7 @@ emboss
 
 ..  confval:: emboss
     :name: gifbuilder-text-emboss
-    :type: GIFBUILDER object :ref:`->EMBOSS <gifbuilder-emboss>`
+    :type: GIFBUILDER object :ref:`EMBOSS <gifbuilder-emboss>`
 
 
 ..  _gifbuilder-text-fontcolor:
@@ -313,7 +313,7 @@ outline
 
 ..  confval:: outline
     :name: gifbuilder-text-outline
-    :type: GIFBUILDER object :ref:`->OUTLINE <gifbuilder-outline>`
+    :type: GIFBUILDER object :ref:`OUTLINE <gifbuilder-outline>`
 
 
 ..  _gifbuilder-text-shadow:
@@ -323,7 +323,7 @@ shadow
 
 ..  confval:: shadow
     :name: gifbuilder-text-shadow
-    :type: GIFBUILDER object :ref:`->SHADOW <gifbuilder-shadow>`
+    :type: GIFBUILDER object :ref:`SHADOW <gifbuilder-shadow>`
 
 
 ..  _gifbuilder-text-spacing:

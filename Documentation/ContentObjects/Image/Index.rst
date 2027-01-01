@@ -507,7 +507,7 @@ imageLinkWrap
 
 ..  confval:: imageLinkWrap
     :name: image-imageLinkWrap
-    :type: :ref:`boolean <data-type-boolean>` / :ref:`->imageLinkWrap <imagelinkwrap>`
+    :type: :ref:`boolean <data-type-boolean>` / :ref:`imageLinkWrap <imagelinkwrap>`
 
     **Note:** Only active if linkWrap is **not** set and file is
     **not** :ref:`GIFBUILDER <gifbuilder>` (as it works with the original

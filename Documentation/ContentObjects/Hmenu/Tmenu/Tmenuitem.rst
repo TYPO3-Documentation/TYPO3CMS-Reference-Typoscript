@@ -176,7 +176,7 @@ additionalParams
     Define parameters that are added to the end of the URL. This must be
     code ready to insert after the last parameter.
 
-    For details, see :ref:`typolink->additionalParams <typolink-additionalparams>`.
+    For details, see :ref:`typolink.additionalParams <typolink-additionalparams>`.
 
 ..  _tmenuitem-donotlinkit:
 
