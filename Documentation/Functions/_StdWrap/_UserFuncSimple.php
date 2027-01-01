@@ -6,8 +6,8 @@ namespace MyVendor\MySitepackage\UserFunctions;
 
 use Psr\Http\Message\ServerRequestInterface;
 use TYPO3\CMS\Core\Attribute\AsAllowedCallable;
+use TYPO3\CMS\Core\LinkHandling\LinkResultInterface;
 use TYPO3\CMS\Core\LinkHandling\LinkService;
-use TYPO3\CMS\Frontend\Typolink\LinkResultInterface;
 
 class TypoLinkUserFunc
 {
