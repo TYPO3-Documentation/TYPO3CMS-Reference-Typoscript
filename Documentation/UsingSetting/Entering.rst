@@ -173,6 +173,21 @@ records (in the :guilabel:`Include TypoScript records` field).
 ..  figure:: /Images/GeneratedScreenshots/TypoScriptModule/IncludeTypoScriptRecords.png
     :alt: The field "Include TypoScript records" with one included record
 
+TYPO3 loads the TypoScript sets and the included TypoScript records before the
+:guilabel:`Constants` and :guilabel:`Setup` fields of the record that includes
+them. The record can therefore override their values. This also applies to an
+included record that has TypoScript sets or included records of its own.
+
+..  versionchanged:: 14.3.15
+    :changelog: important-107378-1797459600
+
+    Before, the order was reversed for an included record if its
+    :guilabel:`Constants` or :guilabel:`Setup` field contained a condition or
+    an :typoscript:`@import`. Values in such a record that had no effect before
+    are now applied. Check the result in the submodule
+    `Active TypoScript <https://docs.typo3.org/permalink/t3tsref:submodule-active-typoscript>`_
+    and remove the values that you do not want.
+
 ..  index:: TypoScript; Included TypoScript
 ..  _typoscript-syntax-typoscript-templates-structure-analyzer:
 
