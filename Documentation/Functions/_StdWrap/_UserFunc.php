@@ -40,10 +40,13 @@ class TypoLinkUserFunc
       } else {
         // Use currently defined URL
         $url = $content->getUrl();
-        // Example how to utilize the cObj and it's wrapping so
+        // Example how to utilize the cObj and its wrapping so
         // that `<a href=...><strong>(TITLE!)</strong></a>`
         // would be returned.
-        $linkText = $cObj->stdWrap_dataWrap('<strong>{FIELD:title}</strong');
+        $linkText = $cObj->stdWrap(
+          $cObj->data['title'],
+          ['htmlSpecialChars' => '1', 'wrap' => '<strong>|</strong>'],
+        );
       }
 
       return $content
