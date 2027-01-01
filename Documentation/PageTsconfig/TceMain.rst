@@ -597,9 +597,13 @@ preview
     If the plugin on your target page shows a list of records by default you will also need something like
     :typoscript:`tx_myextension_pi1.action = show` to ensure the record details are displayed.
 
-    The core automatically sets the "no_cache" and the "L" parameter. The language matches the language of
-    the current record. You may override each parameter by using the :typoscript:`additionalGetParameters` configuration
-    option.
+    The preview link opens the page in the language of the current record. To
+    use another language, set its ID in
+    :typoscript:`additionalGetParameters._language`. For example, always open
+    the preview in the language with the ID `1`:
+
+    ..  literalinclude:: _codesnippets/_previewLanguage.typoscript
+        :caption: EXT:my_sitepackage/Configuration/page.tsconfig
 
     ..  note::
 

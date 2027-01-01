@@ -1,0 +1,6 @@
+TCEMAIN.preview.tx_myextension_domain_model_record {
+  previewPageId = 123
+  additionalGetParameters {
+    _language = 1
+  }
+}
