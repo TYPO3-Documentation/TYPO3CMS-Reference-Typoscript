@@ -127,6 +127,15 @@ this file:
 The PSR-14 event :ref:`BeforeLoadedUserTsConfigEvent <t3coreapi:BeforeLoadedUserTsConfigEvent>` is available to
 add global static user TSconfig before anything else is loaded.
 
+..  versionadded:: 15.0
+    :changelog: feature-109209-1794680297
+
+The PSR-14 event
+:php:`\TYPO3\CMS\Core\TypoScript\IncludeTree\Event\AfterUserTsConfigLoadedEvent`
+is available to add user TSconfig that TYPO3 evaluates last. It can extend or
+override the TSconfig of all extensions, of the backend user groups, and of the
+backend user.
+
 ..  index:: pair: User TSconfig; Verify configuration
 ..  _userverifyingthefinalconfiguration:
 
