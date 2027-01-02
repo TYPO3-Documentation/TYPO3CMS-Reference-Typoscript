@@ -59,7 +59,8 @@ be set:
     # TCEFORM.[tableName].[fieldName].[dataStructureKey].[flexSheet].[flexFieldName with escaped dots].[propertyName]
     TCEFORM.tt_content.pi_flexform.sfregister_create.sDEF.settings\.fields\.selected.addItems.ZZZ = ZZZ
 
-The sheet name (sDEF) must be given only if the FlexForm has a sheet.
+The path must always contain the name of the sheet. If the FlexForm has no
+sheets, use `sDEF`.
 
 The `[dataStructureKey]` is set to the CType for content elements and the type for all
 other tables that have a type field defined.  See
