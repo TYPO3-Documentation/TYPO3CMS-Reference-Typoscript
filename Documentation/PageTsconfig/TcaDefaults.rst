@@ -42,11 +42,45 @@ the values from TCA, user TSconfig and page TSconfig when it creates a record
 without the backend form, see
 `TCAdefaults in the DataHandler <https://docs.typo3.org/permalink/t3tsref:usertstcadefaults-datahandler>`_.
 
-..  note::
-    `TCAdefaults` are not applied to :ref:`FlexForm <t3coreapi:flexforms>` values.
-    These can only be set via :xml:`<default>` elements within the
-    FlexForm data structure.
+..  _pagetstcadefaults-flexform:
 
+Set default values of FlexForm fields
+=====================================
+
+..  versionadded:: 15.0
+    :changelog: feature-102239-1794220811
+
+`TCAdefaults` can set the default values of the fields in a
+`FlexForm <https://docs.typo3.org/permalink/t3coreapi:flexforms>`_. The path has
+the same syntax as the path
+`for FlexForm fields in TCEFORM <https://docs.typo3.org/permalink/t3tsref:tceformapplypropertiesflexform>`_:
+
+`TCAdefaults.[table name].[field].[data structure key].[sheet].[FlexForm field]`
+
+The data structure key of a content element is its CType. If the FlexForm has
+no sheets, use `sDEF` as the name of the sheet. Escape each dot in the name of
+the FlexForm field with a backslash:
+
+..  code-block:: typoscript
+    :caption: EXT:my_sitepackage/Configuration/page.tsconfig
+
+    TCAdefaults.tt_content.pi_flexform.myextension_list.sDEF {
+      settings\.orderBy = title
+      settings\.limit = 5
+    }
+
+The value takes precedence over the
+`default value in the data structure <https://docs.typo3.org/permalink/t3coreapi:default-flexforms-attribute>`_.
+A value in page TSconfig takes precedence over a value in
+`user TSconfig <https://docs.typo3.org/permalink/t3tsref:usertstcadefaults-flexform>`_.
+
+TYPO3 uses these values only when an editor creates a record in a backend form.
+They do not apply to:
+
+*   existing records, even if the FlexForm field has no value yet
+*   fields in FlexForm section containers
+*   records that are created with the
+    :php:`\TYPO3\CMS\Core\DataHandling\DataHandler`
 
 ..  _pagetstcadefaults-example:
 
