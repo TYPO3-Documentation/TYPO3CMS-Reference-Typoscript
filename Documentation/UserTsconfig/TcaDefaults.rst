@@ -93,3 +93,25 @@ In this example: if a user with no write access to the field `tt_content.header_
 creates a new content element of type `textmedia` the header layout will be set
 to 3. If the user does have write access to the field, 3 will be used by default
 and they may change it.
+
+..  _usertstcadefaults-flexform:
+
+Set default values of FlexForm fields in user TSconfig
+======================================================
+
+..  versionadded:: 15.0
+    :changelog: feature-102239-1794220811
+
+`TCAdefaults` can set the default values of FlexForm fields in user TSconfig,
+too. The path and the limits are the same as
+`for FlexForm fields in page TSconfig <https://docs.typo3.org/permalink/t3tsref:pagetstcadefaults-flexform>`_:
+
+..  code-block:: typoscript
+    :caption: EXT:my_sitepackage/Configuration/user.tsconfig
+
+    TCAdefaults.tt_content.pi_flexform.myextension_list.sDEF {
+      settings\.limit = 5
+    }
+
+If page TSconfig sets a default value for the same field, the value from page
+TSconfig is used.
